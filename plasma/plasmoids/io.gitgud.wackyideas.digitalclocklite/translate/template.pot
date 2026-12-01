@@ -1,0 +1,221 @@
+# Translation of digitalclocklite in LANGUAGE
+# Copyright (C) 2026
+# This file is distributed under the same license as the io.gitgud.wackyideas.digitalclocklite package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: io.gitgud.wackyideas.digitalclocklite\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 03:26+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: metadata.json
+msgid "Digital Clock Lite"
+msgstr ""
+
+#: metadata.json
+msgid "Time displayed in a digital format"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "Appearance"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "Calendar"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "Time Zones"
+msgstr ""
+
+#: contents/ui/CalendarView.qml
+msgid "No events for today"
+msgstr ""
+
+#: contents/ui/CalendarView.qml
+msgid "No events for this day"
+msgstr ""
+
+#: contents/ui/CalendarView.qml
+msgid "Change date and time settings..."
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Information"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Show date"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Hide date on shorter taskbars"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Show seconds"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Show pin button"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgctxt "Checkbox label; means 24h clock format, without am/pm"
+msgid "Use 24-hour Clock"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Show local time zone"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Time zone city"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Time zone code"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Date format:"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Long Date"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Short Date"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "ISO Date"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Custom Date"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Custom format:"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Use default font"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgctxt "@info The selected font family (%1) and font size (%2)"
+msgid "%1 %2 pt"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Select Font..."
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Bold"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgid "Italic"
+msgstr ""
+
+#: contents/ui/configAppearance.qml
+msgctxt "@title:window"
+msgid "Select Font"
+msgstr ""
+
+#: contents/ui/configCalendar.qml
+msgid "Show week numbers in Calendar"
+msgstr ""
+
+#: contents/ui/configCalendar.qml
+msgid "First day of week:"
+msgstr ""
+
+#: contents/ui/configCalendar.qml
+msgid "Use Region Defaults"
+msgstr ""
+
+#: contents/ui/configCalendar.qml
+msgid "Available Calendar Plugins"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Tip: if you travel frequently, add your home time zone to this list. It will only appear when you change the systemwide time zone to something else."
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Clock is currently using this time zone"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgctxt "@label This list item shows a time zone city name that is identical to the local time zone's city, and will be hidden in the timezone display in the plasmoid's popup"
+msgid "Hidden while this is the local time zone's city"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Switch Systemwide Time Zone…"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Remove this time zone"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Systemwide Time Zone"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Additional Time Zones"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Add more time zones to display all of them in the applet's pop-up, or use one of them for the clock itself"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Add Time Zones…"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Switch displayed time zone by scrolling over clock applet"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Using this feature does not change the systemwide time zone. When you travel, switch the systemwide time zone instead."
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "Add More Timezones"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "At least one time zone needs to be enabled. Your local timezone was enabled automatically."
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "%1, %2 (%3)"
+msgstr ""
+
+#: contents/ui/configTimeZones.qml
+msgid "%1, %2"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Adjust Date and Time…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Set Time Format…"
+msgstr ""

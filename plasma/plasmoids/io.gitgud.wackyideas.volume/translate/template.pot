@@ -1,0 +1,109 @@
+# Translation of volume in LANGUAGE
+# Copyright (C) 2026
+# This file is distributed under the same license as the io.gitgud.wackyideas.volume package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: io.gitgud.wackyideas.volume\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 03:26+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: metadata.json
+msgid "Sound Mixer"
+msgstr ""
+
+#: metadata.json
+msgid "Adjust the volume of devices and applications"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "General"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "General tweaks"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Show device name instead of placeholder"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Flyout tweaks"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Show labels under icons"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Hide default input"
+msgstr ""
+
+#: contents/ui/StreamListItem.qml
+msgid "Stream name not found"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Audio Volume"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "No output or input devices found"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Volume: Muted"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Volume: %1%"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Middle-click to unmute"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Middle-click to mute all audio"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Scroll to adjust volume"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Device name not found"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Open Volume Mixer"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Raise maximum volume"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Force mute all playback devices"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Force mute all input devices"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Show virtual devices"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "&Configure Audio Devices…"
+msgstr ""

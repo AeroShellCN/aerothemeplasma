@@ -1,0 +1,37 @@
+# Translation of panel in LANGUAGE
+# Copyright (C) 2026
+# This file is distributed under the same license as the io.gitgud.wackyideas.panel package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: io.gitgud.wackyideas.panel\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasmashell&component=Panel\n"
+"POT-Creation-Date: 2026-12-02 03:26+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: metadata.json
+msgid "Panel"
+msgstr ""
+
+#: contents/ui/ConfigOverlay.qml
+msgid "Remove"
+msgstr ""
+
+#: contents/ui/ConfigOverlay.qml
+msgid "Configure…"
+msgstr ""
+
+#: contents/ui/ConfigOverlay.qml
+msgid "Show Alternatives…"
+msgstr ""
+
+#: contents/ui/ConfigOverlay.qml
+msgid "Spacer width"
+msgstr ""

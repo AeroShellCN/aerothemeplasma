@@ -1,0 +1,315 @@
+# Translation of SevenStart in LANGUAGE
+# Copyright (C) 2026
+# This file is distributed under the same license as the io.gitgud.wackyideas.SevenStart package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: io.gitgud.wackyideas.SevenStart\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 03:26+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: metadata.json
+msgid "Seven Start"
+msgstr ""
+
+#: metadata.json
+msgid "Open application menu"
+msgstr ""
+
+#: contents/code/tools.js
+msgid "Remove from Favorites"
+msgstr ""
+
+#: contents/code/tools.js
+msgid "Add to Favorites"
+msgstr ""
+
+#: contents/code/tools.js contents/ui/code/tools.js
+msgid "On All Activities"
+msgstr ""
+
+#: contents/code/tools.js
+msgid "On The Current Activity"
+msgstr ""
+
+#: contents/code/tools.js
+msgid "Show In Favorites"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "General"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "Side panel"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Orb texture"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Orb size (0 for default/no scaling):"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Behavior"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Show applications as:"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Name only"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Description only"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Name (Description)"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Description (Name)"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Switch categories on hover"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Expand search to bookmarks, files and emails"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Enable floating orb for shorter taskbars"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Show recent programs"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Display full name"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Display generic folder icons for categories"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Number of recent programs to display:"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Tweaks"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Apply uneven padding on the search text box"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Offset floating orb into the taskbar"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Enable shadow"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Choose runner for the 'Run' entry"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "KRunner"
+msgstr ""
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Execbin"
+msgstr ""
+
+#: contents/ui/ConfigSidepanel.qml
+msgid "Customize how links, icons, and menus look and behave."
+msgstr ""
+
+#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml contents/ui/KickoffItemChild.qml
+msgid "Unpin from taskbar"
+msgstr ""
+
+#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml contents/ui/KickoffItemChild.qml
+msgid "Pin to taskbar"
+msgstr ""
+
+#: contents/ui/IconPicker.qml
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose..."
+msgstr ""
+
+#: contents/ui/IconPicker.qml
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset"
+msgstr ""
+
+#: contents/ui/MenuRepresentation.qml
+msgid " Search programs and files"
+msgstr ""
+
+#: contents/ui/MenuRepresentation.qml
+msgid "Closes all open programs, shuts down Linux, and then turns off your computer."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Home directory"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Open your personal folder."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Documents"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Access letters, reports, notes and other kinds of documents."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Pictures"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "View and organize digital pictures"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Music"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Play music and other audio files."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Videos"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Watch home movies and other digital videos."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Downloads"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Find Internet downloads and links to favorite websites."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Games"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Play and manage games on your computer."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Recent Items"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Computer"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "See the disk drives and other hardware connected to your computer."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Network"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Access the computers and devices that are on your network."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Control Panel"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Change settings and customize the functionality of your computer."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Devices and Printers"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "View and manage devices, printers and print jobs"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Default Programs"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Choose default programs for web browsing, e-mail, playing music, and other activities."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Help and Support"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Find Help topics, tutorials, troubleshooting, and other support services."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Run"
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Run..."
+msgstr ""
+
+#: contents/ui/SidePanelModels.qml
+msgid "Opens a program, folder, document, or web site."
+msgstr ""
+
+#: contents/ui/code/tools.js
+msgid "Unpin from Start Menu"
+msgstr ""
+
+#: contents/ui/code/tools.js
+msgid "Pin to Start Menu"
+msgstr ""
+
+#: contents/ui/code/tools.js
+msgid "On the Current Activity"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Start"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Edit Applications..."
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Task Manager"
+msgstr ""

@@ -1,0 +1,109 @@
+# Translation of volume in LANGUAGE
+# Copyright (C) 2026
+# This file is distributed under the same license as the io.gitgud.wackyideas.volume package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: io.gitgud.wackyideas.volume\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 03:26+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Toad114514 <xiaolan2332021@163.com>\n"
+"Language-Team: AeroShellCN <Gunmu@gunmu.email>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: metadata.json
+msgid "Sound Mixer"
+msgstr "音量合成器"
+
+#: metadata.json
+msgid "Adjust the volume of devices and applications"
+msgstr "调整设备和应用程序的音量"
+
+#: contents/config/config.qml
+msgid "General"
+msgstr "全局"
+
+#: contents/ui/ConfigGeneral.qml
+msgid "General tweaks"
+msgstr "全局设定"
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Show device name instead of placeholder"
+msgstr "显示设备名称而不是占位符"
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Flyout tweaks"
+msgstr "弹出设定"
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Show labels under icons"
+msgstr "在图标下方显示标签"
+
+#: contents/ui/ConfigGeneral.qml
+msgid "Hide default input"
+msgstr "隐藏默认输入"
+
+#: contents/ui/StreamListItem.qml
+msgid "Stream name not found"
+msgstr "找不到输入流"
+
+#: contents/ui/main.qml
+msgid "Audio Volume"
+msgstr "音频音量"
+
+#: contents/ui/main.qml
+msgid "No output or input devices found"
+msgstr "没有输出或输入设备"
+
+#: contents/ui/main.qml
+msgid "Volume: Muted"
+msgstr "扬声器：静音"
+
+#: contents/ui/main.qml
+msgid "Volume: %1%"
+msgstr "扬声器：%1%"
+
+#: contents/ui/main.qml
+msgid "Middle-click to unmute"
+msgstr "鼠标中键取消静音"
+
+#: contents/ui/main.qml
+msgid "Middle-click to mute all audio"
+msgstr "鼠标中键静音所有音频"
+
+#: contents/ui/main.qml
+msgid "Scroll to adjust volume"
+msgstr "滚动调整音量"
+
+#: contents/ui/main.qml
+msgid "Device name not found"
+msgstr "找不到设备名称"
+
+#: contents/ui/main.qml
+msgid "Open Volume Mixer"
+msgstr "打开音频合成器"
+
+#: contents/ui/main.qml
+msgid "Raise maximum volume"
+msgstr "突破最啊音量"
+
+#: contents/ui/main.qml
+msgid "Force mute all playback devices"
+msgstr "强制静音所有回放设备"
+
+#: contents/ui/main.qml
+msgid "Force mute all input devices"
+msgstr "强制静音所有输入设备"
+
+#: contents/ui/main.qml
+msgid "Show virtual devices"
+msgstr "显示虚拟设备"
+
+#: contents/ui/main.qml
+msgid "&Configure Audio Devices…"
+msgstr "配置音频设备(&C)..."
