@@ -90,7 +90,7 @@ msgstr "打开音频合成器"
 
 #: contents/ui/main.qml
 msgid "Raise maximum volume"
-msgstr "突破最啊音量"
+msgstr "突破最大音量"
 
 #: contents/ui/main.qml
 msgid "Force mute all playback devices"
