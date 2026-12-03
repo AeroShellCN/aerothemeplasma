@@ -10,7 +10,7 @@ Window {
     property string purpose
     property int index
 
-    property string text: "New watermark"
+    property string text: i18n("New watermark")
     property bool bold: false
     property string color: "FFFFFF"
     property int horizontalAlignment: 2

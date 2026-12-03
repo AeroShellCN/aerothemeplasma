@@ -8,7 +8,7 @@
             }
         ],
         "BugReportUrl": "https://bugs.kde.org/enter_bug.cgi?product=plasmashell&component=Keyboard%20Layout",
-        "Description": "Show/switch keyboard layout",
+        "Description": "显示/切换键盘布局",
         "Description[ar]": "اعرض/بدّل بين تخطيطات لوحات المفاتيح",
         "Description[az]": "Klaviatura qatını göstərmək/dəyişmək",
         "Description[be]": "Паказ і пераключэнне раскладкі клавіятуры",
@@ -60,7 +60,7 @@
         "Icon": "input-keyboard",
         "Id": "io.gitgud.wackyideas.keyboardlayout",
         "License": "GPL-2.0+",
-        "Name": "Keyboard Layout Switcher",
+        "Name": "键盘布局切换器",
         "Name[af]": "Sleutelbord Uitleg",
         "Name[ar]": "تخطيط لوحة المفاتيح",
         "Name[az]": "Klaviatura qatı",

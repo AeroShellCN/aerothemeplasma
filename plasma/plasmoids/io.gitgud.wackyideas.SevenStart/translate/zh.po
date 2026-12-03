@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.SevenStart\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 03:26+0800\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: zh_CN <LL@li.org>\n"
@@ -23,6 +23,23 @@ msgstr ""
 #: metadata.json
 msgid "Open application menu"
 msgstr "仿 Win7 开始按钮的应用程序菜单"
+
+#: contents/config/main.xml
+msgid ""
+"The plugin id's of additional KRunner plugins to use. Only used if "
+"useExtraRunners is true."
+msgstr "此插件 id 为额外的 KRunner 插件。仅在"
+"useExtraRunners 为 true 时使用。"
+
+#: contents/config/main.xml
+msgid "Whether to switch between menu categories by hovering them."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Are the favorites ported to use KActivitiesStats to allow per-activity "
+"favorites"
+msgstr ""
 
 #: contents/code/tools.js
 msgid "Remove from Favorites"
@@ -118,11 +135,11 @@ msgstr "设定"
 
 #: contents/ui/ConfigGeneral.qml
 msgid "Apply uneven padding on the search text box"
-msgstr ""
+msgstr "在搜索文本框上应用不均匀填充"
 
 #: contents/ui/ConfigGeneral.qml
 msgid "Offset floating orb into the taskbar"
-msgstr "浮动开始按钮的偏移量"
+msgstr "浮动开始按钮偏移到任务栏"
 
 #: contents/ui/ConfigGeneral.qml
 msgid "Enable shadow"
@@ -130,7 +147,7 @@ msgstr "启用阴影效果"
 
 #: contents/ui/ConfigGeneral.qml
 msgid "Choose runner for the 'Run' entry"
-msgstr "选择“运行”的入口方式"
+msgstr "选择“运行”所打开的运行器"
 
 #: contents/ui/ConfigGeneral.qml
 msgid "KRunner"
@@ -144,13 +161,23 @@ msgstr ""
 msgid "Customize how links, icons, and menus look and behave."
 msgstr "自定义链接、图标和菜单的外观和行为。"
 
-#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml contents/ui/KickoffItemChild.qml
+#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml
+#: contents/ui/KickoffItemChild.qml
 msgid "Unpin from taskbar"
 msgstr "取消锁定到任务栏"
 
-#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml contents/ui/KickoffItemChild.qml
+#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml
+#: contents/ui/KickoffItemChild.qml
 msgid "Pin to taskbar"
 msgstr "锁定到任务栏"
+
+#: contents/ui/IconPicker.qml
+msgid ""
+"Customize the way the menu orb looks like using ClassicShell/OpenShell-"
+"compatible PNG resources.\n"
+"Only orb textures with three frames are supported."
+msgstr "自定义菜单圆球让其看起来兼容 ClassicShell/OpenShell PNG 资源。\n"
+"仅支持三帧的圆球纹理"
 
 #: contents/ui/IconPicker.qml
 msgctxt "@item:inmenu Open icon chooser dialog"
@@ -163,12 +190,26 @@ msgid "Reset"
 msgstr "重置"
 
 #: contents/ui/MenuRepresentation.qml
+msgid "All Programs"
+msgstr "所有程序"
+
+#: contents/ui/MenuRepresentation.qml
 msgid " Search programs and files"
 msgstr " 搜索程序和文件"
 
 #: contents/ui/MenuRepresentation.qml
-msgid "Closes all open programs, shuts down Linux, and then turns off your computer."
+msgid ""
+"Closes all open programs, shuts down Linux, and then turns off your computer."
 msgstr "关闭所有打开的程序，关闭 Linux，然后关闭计算机。"
+
+#: contents/ui/MenuRepresentation.qml
+msgctxt "@action:button"
+msgid "Shut down"
+msgstr "关机"
+
+#: contents/ui/NavGrid.qml
+msgid "No items match your search."
+msgstr "没有与搜索结果匹配的项。"
 
 #: contents/ui/SidePanelModels.qml
 msgid "Home directory"
@@ -267,7 +308,9 @@ msgid "Default Programs"
 msgstr "默认程序"
 
 #: contents/ui/SidePanelModels.qml
-msgid "Choose default programs for web browsing, e-mail, playing music, and other activities."
+msgid ""
+"Choose default programs for web browsing, e-mail, playing music, and other "
+"activities."
 msgstr "选择用于 Web 浏览、收发电子邮件、播放音乐和其他活动的默认程序。"
 
 #: contents/ui/SidePanelModels.qml
@@ -275,7 +318,8 @@ msgid "Help and Support"
 msgstr "帮助与支持"
 
 #: contents/ui/SidePanelModels.qml
-msgid "Find Help topics, tutorials, troubleshooting, and other support services."
+msgid ""
+"Find Help topics, tutorials, troubleshooting, and other support services."
 msgstr "查找帮助主题、教程、疑难解答和其他支持服务。"
 
 #: contents/ui/SidePanelModels.qml

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.digitalclocklite\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 00:14+0800\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,6 +22,94 @@ msgstr ""
 
 #: metadata.json
 msgid "Time displayed in a digital format"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether the timezone should be displayed when the clock is showing the local "
+"timezone."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether seconds should be shown in the clock."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether the date should be shown next to the clock."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"The date format to display. Options are: shortDate, longDate, isoDate, "
+"customDate."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Font family. e.g \"arial\". The system font is used if this is not set."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Sets the font to bold."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Sets the font to italic."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"A list of the time zones available on mouse wheel. Requires "
+"wheelChangesTimezone to be true. Format is \"Europe/London\". Special entry "
+"\"Local\" indicates system time zone."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"When multiple time zones are configured, this is the one shown on widget "
+"restore."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether the mouse wheel switches between the timezones configured in "
+"selectedTimeZones."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether the timezone is displayed as a code i.e. \"GMT\" or full text i.e. "
+"\"London\"."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether the calendar should show week numbers."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Force the calendar to use a specific week day as first day of a week. -1 "
+"means follow user locale, 0 is Sunday, 1 is Monday, etc."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Force the clock to use 12/24 hour time, instead of following the user locale."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "A list of plugins where additional calendar event data can be sourced."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether the popup should remain open when another window is activated"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether the pin button should be visible"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Notify for update on startup"
 msgstr ""
 
 #: contents/config/config.qml
@@ -152,7 +240,9 @@ msgid "Available Calendar Plugins"
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
-msgid "Tip: if you travel frequently, add your home time zone to this list. It will only appear when you change the systemwide time zone to something else."
+msgid ""
+"Tip: if you travel frequently, add your home time zone to this list. It will "
+"only appear when you change the systemwide time zone to something else."
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
@@ -160,7 +250,10 @@ msgid "Clock is currently using this time zone"
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
-msgctxt "@label This list item shows a time zone city name that is identical to the local time zone's city, and will be hidden in the timezone display in the plasmoid's popup"
+msgctxt ""
+"@label This list item shows a time zone city name that is identical to the "
+"local time zone's city, and will be hidden in the timezone display in the "
+"plasmoid's popup"
 msgid "Hidden while this is the local time zone's city"
 msgstr ""
 
@@ -181,7 +274,9 @@ msgid "Additional Time Zones"
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
-msgid "Add more time zones to display all of them in the applet's pop-up, or use one of them for the clock itself"
+msgid ""
+"Add more time zones to display all of them in the applet's pop-up, or use "
+"one of them for the clock itself"
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
@@ -193,7 +288,9 @@ msgid "Switch displayed time zone by scrolling over clock applet"
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
-msgid "Using this feature does not change the systemwide time zone. When you travel, switch the systemwide time zone instead."
+msgid ""
+"Using this feature does not change the systemwide time zone. When you "
+"travel, switch the systemwide time zone instead."
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
@@ -201,7 +298,9 @@ msgid "Add More Timezones"
 msgstr ""
 
 #: contents/ui/configTimeZones.qml
-msgid "At least one time zone needs to be enabled. Your local timezone was enabled automatically."
+msgid ""
+"At least one time zone needs to be enabled. Your local timezone was enabled "
+"automatically."
 msgstr ""
 
 #: contents/ui/configTimeZones.qml

@@ -84,7 +84,7 @@ KCM.SimpleKCM {
 				elide: Text.ElideRight
 			}
 
-            title: i18n("Customize how links, icons, and menus look and behave.")
+            title: i18n("自定义链接、图标和菜单的外观和行为。")
 
 			ColumnLayout {
 

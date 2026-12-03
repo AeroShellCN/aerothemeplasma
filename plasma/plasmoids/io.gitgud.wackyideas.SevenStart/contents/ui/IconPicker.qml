@@ -41,15 +41,15 @@ RowLayout {
             Layout.fillWidth: true
             Layout.fillHeight: true
             wrapMode: Text.WordWrap
-            text: "Customize the way the menu orb looks like using ClassicShell/OpenShell-compatible PNG resources.\nOnly orb textures with three frames are supported."
+            text: i18n("自定义菜单圆球让其看起来兼容 ClassicShell/OpenShell PNG 资源。\n仅支持三帧的圆球纹理")
         }
         RowLayout {
             Button {
-                text: i18nc("@item:inmenu Open icon chooser dialog", "Choose...")
+                text: i18nc("@item:inmenu Open icon chooser dialog", "选择...")
                 onClicked: iconDialog.open()
             }
             Button {
-                text: i18nc("@item:inmenu Reset icon to default", "Reset")
+                text: i18nc("@item:inmenu Reset icon to default", "重置")
                 onClicked: setDefaultIcon()
             }
         }

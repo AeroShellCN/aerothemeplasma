@@ -6,8 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.networkmanagement\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasma-nm&component=applet\n"
-"POT-Creation-Date: 2026-12-04 00:14+0800\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasma-"
+"nm&component=applet\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,6 +23,10 @@ msgstr ""
 
 #: metadata.json
 msgid "Network status and control"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Last selected details tab (speed, details)"
 msgstr ""
 
 #: contents/ui/ConnectionItem.qml
@@ -130,7 +135,9 @@ msgstr ""
 
 #: contents/ui/TrafficMonitor.qml
 msgctxt "@info:tooltip"
-msgid "Current download speed is %1 kibibytes per second; current upload speed is %2 kibibytes per second"
+msgid ""
+"Current download speed is %1 kibibytes per second; current upload speed is "
+"%2 kibibytes per second"
 msgstr ""
 
 #: contents/ui/TrafficMonitor.qml

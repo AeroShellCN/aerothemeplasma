@@ -73,7 +73,7 @@ Item {
         var pinAction = {   // Add custom action
           icon: "pin",
           actionId: "pinToTasks",
-          text: unpin ? i18n("Unpin from taskbar") : i18n("Pin to taskbar"),
+          text: unpin ? i18n("取消锁定到任务栏") : i18n("锁定到任务栏"),
           action: () => {
             if(unpin) {
               panel.sevenTasksReference.applet.unpinTask(entry);

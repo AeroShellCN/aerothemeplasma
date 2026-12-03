@@ -6,8 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.keyboardlayout\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasmashell&component=Keyboard%20Layout\n"
-"POT-Creation-Date: 2026-12-04 00:14+0800\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?"
+"product=plasmashell&component=Keyboard%20Layout\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,6 +23,10 @@ msgstr ""
 
 #: metadata.json
 msgid "Show/switch keyboard layout"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to show text, a flag, or both on the compact representation."
 msgstr ""
 
 #: contents/config/config.qml

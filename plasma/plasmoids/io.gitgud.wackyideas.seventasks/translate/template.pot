@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.seventasks\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 00:14+0800\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,6 +22,163 @@ msgstr ""
 
 #: metadata.json
 msgid "Classic taskbar-style window switcher displaying icons and text"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to show only window tasks that are on the same screen as the widget."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to only show tasks that are on the current virtual desktop."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to show only tasks that are on the current activity."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to show only window tasks that are minmized."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to unhide if a window wants attention."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "How tasks are grouped: 0 = Do Not Group, 1 = By Program Name"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"What happens when clicking on a grouped task: 0 = cycle through grouped "
+"tasks, 1 = try to show tooltips, 2 = try to show present Windows effect, 3 = "
+"show textual list (AKA group dialog)"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether groups are to be reduced to a single task button and expand into a "
+"popup or task buttons are grouped on the widget itself."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to group always or only when the widget runs out of space to show "
+"additional task buttons comfortably."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Window previews caption alignment. 0 = Left, 1 = Center, 2 = Right"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"The id's (usually .desktop file names) of applications that should not have "
+"their tasks grouped."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"The launcher URLs (usually .desktop file or executable URLs) of applications "
+"that should not have their tasks grouped."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"How to sort tasks: 0 = Do Not Sort, 1 = Manually, 2 = Alphabetically, 3 = By "
+"Desktop, 4 = By Activity"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether launcher tasks are sorted separately at the left side of the widget "
+"or can be mixed with other tasks."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether launcher tasks should be hidden when their application is launched."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"The maximum number of rows (in a horizontal-orientation containment, i.e. "
+"panel) or columns (in a vertical-orientation containment) to layout task "
+"buttons in."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to try and always layout task buttons in as many rows/columns as set "
+"via maxStripes."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether using the mouse wheel with the mouse pointer above the widget should "
+"switch between tasks."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to skip minimized tasks when switching between them using the mouse "
+"wheel."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to request the window manager highlight windows when hovering "
+"corresponding task tooltips."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"The list of launcher tasks on the widget. Usually .desktop file or "
+"executable URLs. Special URLs such as preferred://browser that expand to "
+"default applications are supported."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "What to do on middle-mouse click on a task button."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to indicate applications that are playing audio including an option "
+"to mute them."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether task manager should occupy all available space."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether task buttons should change in appearance when the mouse pointer is "
+"above them."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"The maximum number of text lines to show in a task button. 0 means no limit."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to minimize the currently-active task when clicked. If false, "
+"clicking on the currently-active task will do nothing."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to grow the tasks in according to system configuration or opposite "
+"to system configuration."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Spacing between icons in task manager. Margin is multiplied by this value."
 msgstr ""
 
 #: contents/config/config.qml
@@ -112,12 +269,15 @@ msgid "Cycles through tasks"
 msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
-msgctxt "Completes the sentence 'Clicking grouped task shows tooltip window thumbnails' "
+msgctxt ""
+"Completes the sentence 'Clicking grouped task shows tooltip window "
+"thumbnails' "
 msgid "Shows small window previews"
 msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
-msgctxt "Completes the sentence 'Clicking grouped task shows windows side by side' "
+msgctxt ""
+"Completes the sentence 'Clicking grouped task shows windows side by side' "
 msgid "Shows large window previews"
 msgstr ""
 
@@ -127,7 +287,9 @@ msgid "Shows textual list"
 msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
-msgid "The compositor does not support displaying windows side by side, so a textual list will be displayed instead."
+msgid ""
+"The compositor does not support displaying windows side by side, so a "
+"textual list will be displayed instead."
 msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
@@ -200,7 +362,9 @@ msgid "Opens a new window"
 msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
-msgctxt "Part of a sentence: 'Middle-clicking any task minimizes/restores window or group'"
+msgctxt ""
+"Part of a sentence: 'Middle-clicking any task minimizes/restores window or "
+"group'"
 msgid "Minimizes/Restores window or group"
 msgstr ""
 
@@ -210,7 +374,9 @@ msgid "Toggles grouping"
 msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
-msgctxt "Part of a sentence: 'Middle-clicking any task brings it to the current virtual desktop'"
+msgctxt ""
+"Part of a sentence: 'Middle-clicking any task brings it to the current "
+"virtual desktop'"
 msgid "Brings it to the current virtual desktop"
 msgstr ""
 
@@ -462,6 +628,10 @@ msgstr ""
 
 #: contents/ui/TasksMenu.qml
 msgid "Media"
+msgstr ""
+
+#: contents/ui/TasksMenu.qml
+msgid "Pin program to taskbar"
 msgstr ""
 
 #: contents/ui/TasksMenu.qml

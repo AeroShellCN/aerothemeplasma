@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.volume\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 00:14+0800\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,6 +22,34 @@ msgstr ""
 
 #: metadata.json
 msgid "Adjust the volume of devices and applications"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Currently shown tab (devices, streams)"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to show a popup when the volume changes"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to show a popup when mute state changes"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to show a popup when microphone volume changes"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Whether to show a popup when the default output device changes (e.g. "
+"plugging in a headset)"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Devices that were not muted with global mute, and will remain muted "
+"afterwards."
 msgstr ""
 
 #: contents/config/config.qml

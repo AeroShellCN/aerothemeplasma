@@ -6,8 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.battery\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasmashell&component=Battery%20Monitor\n"
-"POT-Creation-Date: 2026-12-04 00:14+0800\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?"
+"product=plasmashell&component=Battery%20Monitor\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,7 +22,13 @@ msgid "Battery"
 msgstr ""
 
 #: metadata.json
-msgid "Control power management settings and see the power status of your battery"
+msgid ""
+"Control power management settings and see the power status of your battery"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"If true, the battery will display a little charge percentage label inside."
 msgstr ""
 
 #: contents/ui/BatteryItem.qml
@@ -129,7 +136,9 @@ msgstr ""
 
 #: contents/ui/InhibitionItem.qml
 msgctxt "Minimize the length of this string as much as possible"
-msgid "Your laptop is configured not to sleep when closing the lid while an external monitor is connected."
+msgid ""
+"Your laptop is configured not to sleep when closing the lid while an "
+"external monitor is connected."
 msgstr ""
 
 #: contents/ui/InhibitionItem.qml
@@ -150,7 +159,9 @@ msgid "An application is currently blocking sleep and screen locking (%1)"
 msgstr ""
 
 #: contents/ui/InhibitionItem.qml
-msgid "An application is currently blocking sleep and screen locking (unknown reason)"
+msgid ""
+"An application is currently blocking sleep and screen locking (unknown "
+"reason)"
 msgstr ""
 
 #: contents/ui/InhibitionItem.qml
@@ -174,27 +185,37 @@ msgid "Unknown application: unknown reason"
 msgstr ""
 
 #: contents/ui/InhibitionItem.qml
-msgctxt "@action:button Prevent an app from blocking automatic sleep and screen locking after inactivity"
+msgctxt ""
+"@action:button Prevent an app from blocking automatic sleep and screen "
+"locking after inactivity"
 msgid "Unblock"
 msgstr ""
 
 #: contents/ui/InhibitionItem.qml
-msgctxt "@action:button Undo preventing an app from blocking automatic sleep and screen locking after inactivity"
+msgctxt ""
+"@action:button Undo preventing an app from blocking automatic sleep and "
+"screen locking after inactivity"
 msgid "Block Again"
 msgstr ""
 
 #: contents/ui/InhibitionItem.qml
-msgctxt "@action:button Prevent an app from blocking automatic sleep and screen locking after inactivity"
+msgctxt ""
+"@action:button Prevent an app from blocking automatic sleep and screen "
+"locking after inactivity"
 msgid "Only this time"
 msgstr ""
 
 #: contents/ui/InhibitionItem.qml
-msgctxt "@action:button Prevent an app from blocking automatic sleep and screen locking after inactivity"
+msgctxt ""
+"@action:button Prevent an app from blocking automatic sleep and screen "
+"locking after inactivity"
 msgid "Every time for this app and reason"
 msgstr ""
 
 #: contents/ui/PopupDialog.qml
-msgid "There is a problem with your battery, so your computer might shut down suddenly."
+msgid ""
+"There is a problem with your battery, so your computer might shut down "
+"suddenly."
 msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
@@ -226,11 +247,14 @@ msgid "Failed to activate %1 mode"
 msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
-msgid "Performance mode has been disabled to reduce heat generation because the computer has detected that it may be sitting on your lap."
+msgid ""
+"Performance mode has been disabled to reduce heat generation because the "
+"computer has detected that it may be sitting on your lap."
 msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
-msgid "Performance mode is unavailable because the computer is running too hot."
+msgid ""
+"Performance mode is unavailable because the computer is running too hot."
 msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
@@ -238,7 +262,9 @@ msgid "Performance mode is unavailable."
 msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
-msgid "Performance may be lowered to reduce heat generation because the computer has detected that it may be sitting on your lap."
+msgid ""
+"Performance may be lowered to reduce heat generation because the computer "
+"has detected that it may be sitting on your lap."
 msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
@@ -256,7 +282,9 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: contents/ui/PowerProfileItem.qml
-msgctxt "%1 is the name of the application, %2 is the reason provided by it for activating performance mode"
+msgctxt ""
+"%1 is the name of the application, %2 is the reason provided by it for "
+"activating performance mode"
 msgid "%1: %2"
 msgstr ""
 
@@ -269,7 +297,10 @@ msgid "Power profiles are not supported on your device."
 msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
-msgid "Power profiles may be supported on your device.<nl/>Try installing the <command>power-profiles-daemon</command> package using your distribution's package manager and restarting the system."
+msgid ""
+"Power profiles may be supported on your device.<nl/>Try installing the "
+"<command>power-profiles-daemon</command> package using your distribution's "
+"package manager and restarting the system."
 msgstr ""
 
 #: contents/ui/main.qml
@@ -327,7 +358,8 @@ msgid "Not charging"
 msgstr ""
 
 #: contents/ui/main.qml
-msgid "Automatic sleep and screen locking are disabled; middle-click to re-enable"
+msgid ""
+"Automatic sleep and screen locking are disabled; middle-click to re-enable"
 msgstr ""
 
 #: contents/ui/main.qml

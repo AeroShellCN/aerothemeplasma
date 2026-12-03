@@ -694,7 +694,7 @@ PlasmaCore.Dialog {
 				}
 				Text {
 					id: showingAllProgramsText
-					text: "    All Programs"
+					text: "    " + i18n("所有程序")
 					font.pixelSize: 12
 					anchors.left: arrowDirection.right
 					anchors.leftMargin: Kirigami.Units.mediumSpacing
@@ -751,7 +751,7 @@ PlasmaCore.Dialog {
 						anchors.bottomMargin: 2
 						font.italic: true
 						color: searchFieldPlaceholderColor
-						text: i18n(" Search programs and files")
+						text: i18n(" 搜索程序和文件")
 						verticalAlignment: Text.AlignVCenter
 						visible: !searching
 						style: Text.Outline
@@ -1195,7 +1195,7 @@ PlasmaCore.Dialog {
 					}
 
 					mainItem: Text {
-						text: i18n("Closes all open programs, shuts down Linux, and then turns off your computer.")
+						text: i18n("关闭所有打开的程序，关闭 Linux，然后关闭计算机。")
 					}
 				}
 				onFocusChanged: {
@@ -1209,7 +1209,7 @@ PlasmaCore.Dialog {
 
 				Text {
 					id: shutDownText
-					text: i18nd("plasma_lookandfeel_org.kde.lookandfeel", "Shut down")
+					text: i18nc("@action:button", "关机")
 
 					font.pixelSize: 12
 					color: searching ? shutdownTextColor : Kirigami.Theme.textColor

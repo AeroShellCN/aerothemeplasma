@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.SevenStart\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 00:14+0800\n"
+"POT-Creation-Date: 2026-12-04 02:47+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,6 +22,22 @@ msgstr ""
 
 #: metadata.json
 msgid "Open application menu"
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"The plugin id's of additional KRunner plugins to use. Only used if "
+"useExtraRunners is true."
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Whether to switch between menu categories by hovering them."
+msgstr ""
+
+#: contents/config/main.xml
+msgid ""
+"Are the favorites ported to use KActivitiesStats to allow per-activity "
+"favorites"
 msgstr ""
 
 #: contents/code/tools.js
@@ -144,12 +160,21 @@ msgstr ""
 msgid "Customize how links, icons, and menus look and behave."
 msgstr ""
 
-#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml contents/ui/KickoffItemChild.qml
+#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml
+#: contents/ui/KickoffItemChild.qml
 msgid "Unpin from taskbar"
 msgstr ""
 
-#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml contents/ui/KickoffItemChild.qml
+#: contents/ui/GenericItem.qml contents/ui/KickoffItem.qml
+#: contents/ui/KickoffItemChild.qml
 msgid "Pin to taskbar"
+msgstr ""
+
+#: contents/ui/IconPicker.qml
+msgid ""
+"Customize the way the menu orb looks like using ClassicShell/OpenShell-"
+"compatible PNG resources.\n"
+"Only orb textures with three frames are supported."
 msgstr ""
 
 #: contents/ui/IconPicker.qml
@@ -163,11 +188,25 @@ msgid "Reset"
 msgstr ""
 
 #: contents/ui/MenuRepresentation.qml
+msgid "All Programs"
+msgstr ""
+
+#: contents/ui/MenuRepresentation.qml
 msgid " Search programs and files"
 msgstr ""
 
 #: contents/ui/MenuRepresentation.qml
-msgid "Closes all open programs, shuts down Linux, and then turns off your computer."
+msgid ""
+"Closes all open programs, shuts down Linux, and then turns off your computer."
+msgstr ""
+
+#: contents/ui/MenuRepresentation.qml
+msgctxt "@action:button"
+msgid "Shut down"
+msgstr ""
+
+#: contents/ui/NavGrid.qml
+msgid "No items match your search."
 msgstr ""
 
 #: contents/ui/SidePanelModels.qml
@@ -267,7 +306,9 @@ msgid "Default Programs"
 msgstr ""
 
 #: contents/ui/SidePanelModels.qml
-msgid "Choose default programs for web browsing, e-mail, playing music, and other activities."
+msgid ""
+"Choose default programs for web browsing, e-mail, playing music, and other "
+"activities."
 msgstr ""
 
 #: contents/ui/SidePanelModels.qml
@@ -275,7 +316,8 @@ msgid "Help and Support"
 msgstr ""
 
 #: contents/ui/SidePanelModels.qml
-msgid "Find Help topics, tutorials, troubleshooting, and other support services."
+msgid ""
+"Find Help topics, tutorials, troubleshooting, and other support services."
 msgstr ""
 
 #: contents/ui/SidePanelModels.qml

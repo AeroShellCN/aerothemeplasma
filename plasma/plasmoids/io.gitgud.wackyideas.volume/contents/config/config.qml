@@ -23,7 +23,7 @@ import org.kde.plasma.configuration 2.0
 
 ConfigModel {
     ConfigCategory {
-         name: i18n("General")
+         name: i18n("全局")
          icon: "preferences-desktop-plasma"
          source: "ConfigGeneral.qml"
     }

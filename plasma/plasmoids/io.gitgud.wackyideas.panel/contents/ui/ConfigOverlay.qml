@@ -254,7 +254,7 @@ MouseArea {
                     visible: tooltip.location !== PlasmaCore.Types.TopEdge
                              && (configurationArea.currentApplet?.applet.plasmoid.internalAction("remove")?.enabled ?? false)
                     icon.name: "edit-clear"
-                    text: i18n("Remove")
+                    text: i18n("移除")
                     onClicked: {
                         configurationArea.currentApplet.applet.plasmoid.internalAction("remove").trigger();
                         configurationArea.currentApplet = null;
@@ -264,7 +264,7 @@ MouseArea {
                     id: configureButton
                     Layout.fillWidth: true
                     icon.name: "configure"
-                    text: i18n("Configure…")
+                    text: i18n("配置…")
                     visible: configurationArea.currentApplet?.applet.plasmoid.hasConfigurationInterface ?? false
                     onClicked: {
                         configurationArea.currentApplet.applet.plasmoid.internalAction("configure").trigger();
@@ -275,7 +275,7 @@ MouseArea {
                     id: alternativesButton
                     Layout.fillWidth: true
                     icon.name: "preferences-desktop-plasma"
-                    text: i18n("Show Alternatives…")
+                    text: i18n("显示替代项…")
                     onClicked: {
                         configurationArea.currentApplet.applet.plasmoid.internalAction("alternatives").trigger();
                         configurationArea.currentApplet = null;
@@ -288,7 +288,7 @@ MouseArea {
                     visible: tooltip.location === PlasmaCore.Types.TopEdge
                              && (configurationArea.currentApplet?.applet.plasmoid.internalAction("remove")?.enabled ?? false)
                     icon.name: "edit-clear"
-                    text: i18n("Remove")
+                    text: i18n("移除")
                     onClicked: {
                         configurationArea.currentApplet.applet.plasmoid.internalAction("remove").trigger();
                         configurationArea.currentApplet = null;
@@ -298,7 +298,7 @@ MouseArea {
                 Kirigami.Heading {
                     Layout.fillWidth: true
                     visible: panelSpacerWidth.visible
-                    text: i18n("Spacer width")
+                    text: i18n("间隔宽度")
                     textFormat: Text.PlainText
                     level: 3
                     horizontalAlignment: Text.AlignHCenter

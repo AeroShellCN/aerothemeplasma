@@ -490,7 +490,7 @@ PlasmaCore.Dialog {
 
             TasksMenuItemWrapper {
                 id: launcherToggleAction
-                text: "Pin program to taskbar"
+                text: i18n("Pin program to taskbar")
                 icon: "window-pin"
                 visible: visualParent
                 && get(atm.IsLauncher) !== true

@@ -7,7 +7,7 @@
 
   <group name="General">
     <entry name="AppletOrder" type="String">
-      <label>encoded order of items</label>
+      <label>条目的编码顺序</label>
     </entry>
     <entry name="panelThickness" type="Int">
       <default>40</default>

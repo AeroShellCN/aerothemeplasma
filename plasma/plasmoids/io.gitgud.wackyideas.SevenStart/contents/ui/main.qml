@@ -44,7 +44,7 @@ PlasmoidItem {
     Plasmoid.constraintHints: Plasmoid.CanFillArea
     activationTogglesExpanded: false
 
-    toolTipMainText: i18n("Start")
+    toolTipMainText: i18n("开始")
     toolTipSubText: ""
 
     // If the url is empty (default value), then use the fallback url. Otherwise, return the url path relative to
@@ -271,12 +271,12 @@ PlasmoidItem {
 
     Plasmoid.contextualActions: [
         PlasmaCore.Action {
-            text: i18n("Edit Applications...")
+            text: i18n("编辑应用程序...")
             icon.name: "application-menu"
             onTriggered:  menu_executable.exec("kstart kmenuedit");
         },
         PlasmaCore.Action {
-            text: i18n("Task Manager")
+            text: i18n("任务管理器")
             icon.name: "ksysguardd"
             onTriggered: {
                 menu_executable.exec("kstart ksysguard");

@@ -74,14 +74,14 @@
       <default>true</default>
     </entry>
     <entry name="extraRunners" type="StringList">
-      <label>The plugin id's of additional KRunner plugins to use. Only used if useExtraRunners is true.</label>
+      <label>此插件 id 为额外的 KRunner 插件。仅在useExtraRunners 为 true 时使用。</label>
       <default>shell,bookmarks,baloosearch,locations</default>
     </entry>
     <entry name="alignResultsToBottom" type="Bool">
       <default>true</default>
     </entry>
     <entry name="switchCategoriesOnHover" type="Bool">
-      <label>Whether to switch between menu categories by hovering them.</label>
+      <label>是否通过悬停来切换菜单分类。</label>
       <default>true</default>
     </entry>
 
