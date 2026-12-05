@@ -22,28 +22,28 @@ msgstr ""
 
 #: metadata.json
 msgid "Classic taskbar-style window switcher displaying icons and text"
-msgstr ""
+msgstr "经典款 Win7 风味任务栏风格的窗口切换器"
 
 #: contents/config/main.xml
 msgid ""
 "Whether to show only window tasks that are on the same screen as the widget."
-msgstr ""
+msgstr "是否仅显示和小部件同屏幕的任务"
 
 #: contents/config/main.xml
 msgid "Whether to only show tasks that are on the current virtual desktop."
-msgstr ""
+msgstr "是否仅显示当前虚拟桌面的任务"
 
 #: contents/config/main.xml
 msgid "Whether to show only tasks that are on the current activity."
-msgstr ""
+msgstr "是否仅显示当前活动的任务"
 
 #: contents/config/main.xml
 msgid "Whether to show only window tasks that are minmized."
-msgstr ""
+msgstr "是否仅显示最小化的任务"
 
 #: contents/config/main.xml
 msgid "Whether to unhide if a window wants attention."
-msgstr ""
+msgstr "是否在窗口需要关注时取消隐藏"
 
 #: contents/config/main.xml
 msgid "How tasks are grouped: 0 = Do Not Group, 1 = By Program Name"
@@ -183,11 +183,11 @@ msgstr ""
 
 #: contents/config/config.qml
 msgid "Appearance"
-msgstr ""
+msgstr "外观"
 
 #: contents/config/config.qml
 msgid "Behavior"
-msgstr ""
+msgstr "行为"
 
 #: contents/ui/Badge.qml
 msgctxt "Invalid number of new messages, overlay, keep short"
@@ -201,63 +201,63 @@ msgstr ""
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Window previews"
-msgstr ""
+msgstr "窗口预览"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Enabled"
-msgstr ""
+msgstr "启用预览"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Use Window Peek to peek at a single application"
-msgstr ""
+msgstr "在单个应用下使用 Window Peek 预览"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Caption alignment:"
-msgstr ""
+msgstr "标签对齐："
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Left"
-msgstr ""
+msgstr "左"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Center"
-msgstr ""
+msgstr "中"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Right"
-msgstr ""
+msgstr "右"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Show mute button when an app is playing audio"
-msgstr ""
+msgstr "当应用播放音乐时显示静音按钮"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "General"
-msgstr ""
+msgstr "全局"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Show labels next to task icons"
-msgstr ""
+msgstr "在任务图标旁显示标签"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Disable hot tracking"
-msgstr ""
+msgstr "禁用热跟踪（鼠标悬浮时背后的辉光）"
 
 #: contents/ui/ConfigAppearance.qml
 msgid "Use traditional context menus instead of jumplists"
-msgstr ""
+msgstr "使用传统上下文菜单而不是自带的 jumplist"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Group:"
-msgstr ""
+msgstr "分组："
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Do not group"
-msgstr ""
+msgstr "不归类"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "By program name"
-msgstr ""
+msgstr "按照应用名称"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Clicking grouped task:"
@@ -279,7 +279,7 @@ msgstr ""
 msgctxt ""
 "Completes the sentence 'Clicking grouped task shows windows side by side' "
 msgid "Shows large window previews"
-msgstr ""
+msgstr "显示更大的窗口预览"
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt "Completes the sentence 'Clicking grouped task shows textual list' "
@@ -298,27 +298,27 @@ msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Sort:"
-msgstr ""
+msgstr "排序："
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Do not sort"
-msgstr ""
+msgstr "不排序"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Manually"
-msgstr ""
+msgstr "手动"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Alphabetically"
-msgstr ""
+msgstr "按字母"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "By desktop"
-msgstr ""
+msgstr "按桌面"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "By activity"
-msgstr ""
+msgstr "按活动"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Group tasks together"
@@ -326,7 +326,7 @@ msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Keep launchers separate"
-msgstr ""
+msgstr "保持启动器分离"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Hide launchers after application startup"
@@ -335,43 +335,43 @@ msgstr ""
 #: contents/ui/ConfigBehavior.qml
 msgctxt "Part of a sentence: 'Clicking active task minimizes the task'"
 msgid "Clicking active task:"
-msgstr ""
+msgstr "点击活动任务时"
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt "Part of a sentence: 'Clicking active task minimizes the task'"
 msgid "Minimizes the task"
-msgstr ""
+msgstr "最小化任务"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Middle-clicking any task:"
-msgstr ""
+msgstr "中键点击任意任务："
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt "Part of a sentence: 'Middle-clicking any task does nothing'"
 msgid "Does nothing"
-msgstr ""
+msgstr "无操作"
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt "Part of a sentence: 'Middle-clicking any task closes window or group'"
 msgid "Closes window or group"
-msgstr ""
+msgstr "关闭窗口或一个组"
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt "Part of a sentence: 'Middle-clicking any task opens a new window'"
 msgid "Opens a new window"
-msgstr ""
+msgstr "打开新窗口"
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt ""
 "Part of a sentence: 'Middle-clicking any task minimizes/restores window or "
 "group'"
 msgid "Minimizes/Restores window or group"
-msgstr ""
+msgstr "最小化/恢复窗口"
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt "Part of a sentence: 'Middle-clicking any task toggles grouping'"
 msgid "Toggles grouping"
-msgstr ""
+msgstr "切换任务分组"
 
 #: contents/ui/ConfigBehavior.qml
 msgctxt ""
@@ -396,35 +396,35 @@ msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Show only tasks:"
-msgstr ""
+msgstr "显示的任务："
 
 #: contents/ui/ConfigBehavior.qml
 msgid "From current screen"
-msgstr ""
+msgstr "当前屏幕的任务"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "From current desktop"
-msgstr ""
+msgstr "当前桌面的任务"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "From current activity"
-msgstr ""
+msgstr "当前活动的任务"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "That are minimized"
-msgstr ""
+msgstr "最小化的任务"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "When panel is hidden:"
-msgstr ""
+msgstr "面板隐藏时："
 
 #: contents/ui/ConfigBehavior.qml
 msgid "Unhide when a window wants attention"
-msgstr ""
+msgstr "窗口请求注意时，取消隐藏"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "New tasks appear:"
-msgstr ""
+msgstr "新任务出现位置："
 
 #: contents/ui/ConfigBehavior.qml
 msgid "On the bottom"
@@ -432,11 +432,11 @@ msgstr ""
 
 #: contents/ui/ConfigBehavior.qml
 msgid "To the right"
-msgstr ""
+msgstr "右侧"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "To the left"
-msgstr ""
+msgstr "左侧"
 
 #: contents/ui/ConfigBehavior.qml
 msgid "On the Top"
@@ -457,81 +457,81 @@ msgstr ""
 #: contents/ui/ContextMenu.qml contents/ui/TasksMenu.qml
 msgctxt "Play previous track"
 msgid "Previous Track"
-msgstr ""
+msgstr "上一首"
 
 #: contents/ui/ContextMenu.qml contents/ui/TasksMenu.qml
 msgctxt "Pause playback"
 msgid "Pause"
-msgstr ""
+msgstr "暂停"
 
 #: contents/ui/ContextMenu.qml contents/ui/TasksMenu.qml
 msgctxt "Start playback"
 msgid "Play"
-msgstr ""
+msgstr "播放"
 
 #: contents/ui/ContextMenu.qml contents/ui/TasksMenu.qml
 msgctxt "Play next track"
 msgid "Next Track"
-msgstr ""
+msgstr "下一首"
 
 #: contents/ui/ContextMenu.qml contents/ui/TasksMenu.qml
 msgctxt "Stop playback"
 msgid "Stop"
-msgstr ""
+msgstr "停止"
 
 #: contents/ui/ContextMenu.qml contents/ui/TasksMenu.qml
 msgctxt "Quit media player app"
 msgid "Quit"
-msgstr ""
+msgstr "推出"
 
 #: contents/ui/ContextMenu.qml contents/ui/TasksMenu.qml
 msgctxt "Open or bring to the front window of media player app"
 msgid "Restore"
-msgstr ""
+msgstr "恢复"
 
 #: contents/ui/ContextMenu.qml
 msgid "Mute"
-msgstr ""
+msgstr "静音"
 
 #: contents/ui/ContextMenu.qml
 msgid "Open New Window"
-msgstr ""
+msgstr "打开新窗口"
 
 #: contents/ui/ContextMenu.qml
 msgid "Move to &Desktop"
-msgstr ""
+msgstr "移动到桌面(&D)"
 
 #: contents/ui/ContextMenu.qml
 msgid "Move &To Current Desktop"
-msgstr ""
+msgstr "移动到当前桌面(&T)"
 
 #: contents/ui/ContextMenu.qml
 msgid "&All Desktops"
-msgstr ""
+msgstr "所有桌面(&A)"
 
 #: contents/ui/ContextMenu.qml
 msgid "&New Desktop"
-msgstr ""
+msgstr "新桌面(&N)"
 
 #: contents/ui/ContextMenu.qml
 msgid "Show in &Activities"
-msgstr ""
+msgstr "显示活动(&A)"
 
 #: contents/ui/ContextMenu.qml
 msgid "Add To Current Activity"
-msgstr ""
+msgstr "添加到当前活动"
 
 #: contents/ui/ContextMenu.qml
 msgid "All Activities"
-msgstr ""
+msgstr "所有活动"
 
 #: contents/ui/ContextMenu.qml
 msgid "Move to %1"
-msgstr ""
+msgstr "移动到 %1"
 
 #: contents/ui/ContextMenu.qml
 msgid "&Pin to Task Manager"
-msgstr ""
+msgstr "固定到任务栏(&P)"
 
 #: contents/ui/ContextMenu.qml
 msgid "On All Activities"
@@ -543,39 +543,39 @@ msgstr ""
 
 #: contents/ui/ContextMenu.qml
 msgid "Unpin from Task Manager"
-msgstr ""
+msgstr "取消固定到任务栏"
 
 #: contents/ui/ContextMenu.qml
 msgid "More"
-msgstr ""
+msgstr "更多"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "&Move"
-msgstr ""
+msgstr "移动(&M)"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "Re&size"
-msgstr ""
+msgstr "缩放(&R)"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "Ma&ximize"
-msgstr ""
+msgstr "最大化(&X)"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "Mi&nimize"
-msgstr ""
+msgstr "最小化(&N)"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "Keep &Above Others"
-msgstr ""
+msgstr "保持在最上方(&A)"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "Keep &Below Others"
-msgstr ""
+msgstr "保持在最下方(&B)"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "&Fullscreen"
-msgstr ""
+msgstr "全屏(&F)"
 
 #: contents/ui/ContextMenu.qml contents/ui/Task.qml
 msgid "Allow this program to be grouped"
@@ -584,16 +584,16 @@ msgstr ""
 #: contents/ui/ContextMenu.qml
 msgctxt "@item:inmenu"
 msgid "&Close All"
-msgstr ""
+msgstr "关闭所有(&C)"
 
 #: contents/ui/ContextMenu.qml
 msgid "&Close"
-msgstr ""
+msgstr "关闭(&C)"
 
 #: contents/ui/Task.qml
 msgctxt "@info:usagetip %1 application name"
 msgid "Launch %1"
-msgstr ""
+msgstr "启动 %1"
 
 #: contents/ui/Task.qml
 msgctxt "@info:usagetip %1 task name"
@@ -612,32 +612,32 @@ msgstr ""
 
 #: contents/ui/Task.qml
 msgid "Activate %1"
-msgstr ""
+msgstr "激活 %1"
 
 #: contents/ui/TasksMenu.qml
 msgid "Frequent"
-msgstr ""
+msgstr "常用"
 
 #: contents/ui/TasksMenu.qml
 msgid "Recent"
-msgstr ""
+msgstr "近期"
 
 #: contents/ui/TasksMenu.qml
 msgid "Tasks"
-msgstr ""
+msgstr "任务"
 
 #: contents/ui/TasksMenu.qml
 msgid "Media"
-msgstr ""
+msgstr "媒体"
 
 #: contents/ui/TasksMenu.qml
 msgid "Pin program to taskbar"
-msgstr ""
+msgstr "将此程序锁定到任务栏"
 
 #: contents/ui/TasksMenu.qml
 msgid "Unpin program from taskbar"
-msgstr ""
+msgstr "将此程序从任务栏解锁"
 
 #: contents/ui/main.qml
 msgid "Task Manager"
-msgstr ""
+msgstr "任务管理器"
