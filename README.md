@@ -27,6 +27,8 @@ ATP 目前正在测试开发中，已在以下系统上测试过：
 
 ## 本软件仅供学习交流使用，请勿用于商业用途。使用本软件造成的任何后果，作者不承担任何责任。请在使用前自行备份系统。
 
+## AeroShellCN 并不是 AeroShell 或 aeroshell-desktop 官方！这只是一个民间的 AeroShell 套件的非官方的中文汉化。
+
 The Plasma 5 version of ATP is available as a tag in this repository, however it is unmaintained and no longer supported.
 
 Plasma 5 版本的 ATP 可在上游仓库找到对应tag，但不会继续维护，嗯对也不会有汉化别想了。
