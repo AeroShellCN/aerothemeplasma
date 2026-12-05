@@ -110,96 +110,96 @@ msgstr ""
 
 #: contents/config/main.xml
 msgid "Notify for update on startup"
-msgstr ""
+msgstr "启动时提醒更新"
 
 #: contents/config/config.qml
 msgid "Appearance"
-msgstr ""
+msgstr "外观"
 
 #: contents/config/config.qml
 msgid "Calendar"
-msgstr ""
+msgstr "日历"
 
 #: contents/config/config.qml
 msgid "Time Zones"
-msgstr ""
+msgstr "时区"
 
 #: contents/ui/CalendarView.qml
 msgid "No events for today"
-msgstr ""
+msgstr "今日无事可做"
 
 #: contents/ui/CalendarView.qml
 msgid "No events for this day"
-msgstr ""
+msgstr "这天无事可做"
 
 #: contents/ui/CalendarView.qml
 msgid "Change date and time settings..."
-msgstr ""
+msgstr "更改日期和时间设定"
 
 #: contents/ui/configAppearance.qml
 msgid "Information"
-msgstr ""
+msgstr "信息"
 
 #: contents/ui/configAppearance.qml
 msgid "Show date"
-msgstr ""
+msgstr "显示日期"
 
 #: contents/ui/configAppearance.qml
 msgid "Hide date on shorter taskbars"
-msgstr ""
+msgstr "在更短的任务栏上隐藏日期"
 
 #: contents/ui/configAppearance.qml
 msgid "Show seconds"
-msgstr ""
+msgstr "显示秒"
 
 #: contents/ui/configAppearance.qml
 msgid "Show pin button"
-msgstr ""
+msgstr "显示锁定按钮"
 
 #: contents/ui/configAppearance.qml
 msgctxt "Checkbox label; means 24h clock format, without am/pm"
 msgid "Use 24-hour Clock"
-msgstr ""
+msgstr "使用 24 小时制"
 
 #: contents/ui/configAppearance.qml
 msgid "Show local time zone"
-msgstr ""
+msgstr "显示本地时区"
 
 #: contents/ui/configAppearance.qml
 msgid "Time zone city"
-msgstr ""
+msgstr "时区城市"
 
 #: contents/ui/configAppearance.qml
 msgid "Time zone code"
-msgstr ""
+msgstr "时区码"
 
 #: contents/ui/configAppearance.qml
 msgid "Date format:"
-msgstr ""
+msgstr "日期格式："
 
 #: contents/ui/configAppearance.qml
 msgid "Long Date"
-msgstr ""
+msgstr "长日期"
 
 #: contents/ui/configAppearance.qml
 msgid "Short Date"
-msgstr ""
+msgstr "短日期"
 
 #: contents/ui/configAppearance.qml
 msgid "ISO Date"
-msgstr ""
+msgstr "ISO 日期"
 
 #: contents/ui/configAppearance.qml
 msgid "Custom Date"
-msgstr ""
+msgstr "自定义日期"
 
 #: contents/ui/configAppearance.qml
 msgid "Custom format:"
-msgstr ""
+msgstr "自定义格式："
 
 #: contents/ui/configAppearance.qml
 msgid "Use default font"
-msgstr ""
+msgstr "使用默认字体"
 
 #: contents/ui/configAppearance.qml
 msgctxt "@info The selected font family (%1) and font size (%2)"
@@ -208,32 +208,32 @@ msgstr ""
 
 #: contents/ui/configAppearance.qml
 msgid "Select Font..."
-msgstr ""
+msgstr "选择字体..."
 
 #: contents/ui/configAppearance.qml
 msgid "Bold"
-msgstr ""
+msgstr "粗体"
 
 #: contents/ui/configAppearance.qml
 msgid "Italic"
-msgstr ""
+msgstr "斜体"
 
 #: contents/ui/configAppearance.qml
 msgctxt "@title:window"
 msgid "Select Font"
-msgstr ""
+msgstr "选择字体"
 
 #: contents/ui/configCalendar.qml
 msgid "Show week numbers in Calendar"
-msgstr ""
+msgstr "在日历中显示礼拜"
 
 #: contents/ui/configCalendar.qml
 msgid "First day of week:"
-msgstr ""
+msgstr "一周的第一天："
 
 #: contents/ui/configCalendar.qml
 msgid "Use Region Defaults"
-msgstr ""
+msgstr "使用地区默认"
 
 #: contents/ui/configCalendar.qml
 msgid "Available Calendar Plugins"
@@ -243,7 +243,8 @@ msgstr ""
 msgid ""
 "Tip: if you travel frequently, add your home time zone to this list. It will "
 "only appear when you change the systemwide time zone to something else."
-msgstr ""
+msgstr "提示：如果您经常旅行，请将您的家乡时区添加到此列表中。"
+"仅当您将系统范围的时区更改为其他时区时才会出现。"
 
 #: contents/ui/configTimeZones.qml
 msgid "Clock is currently using this time zone"
@@ -259,33 +260,33 @@ msgstr ""
 
 #: contents/ui/configTimeZones.qml
 msgid "Switch Systemwide Time Zone…"
-msgstr ""
+msgstr "切换系统范围的时区..."
 
 #: contents/ui/configTimeZones.qml
 msgid "Remove this time zone"
-msgstr ""
+msgstr "移除此时区"
 
 #: contents/ui/configTimeZones.qml
 msgid "Systemwide Time Zone"
-msgstr ""
+msgstr "系统范围的时区"
 
 #: contents/ui/configTimeZones.qml
 msgid "Additional Time Zones"
-msgstr ""
+msgstr "添加时区"
 
 #: contents/ui/configTimeZones.qml
 msgid ""
 "Add more time zones to display all of them in the applet's pop-up, or use "
 "one of them for the clock itself"
-msgstr ""
+msgstr "在小部件的弹出窗口中显示所有时区，或使用其中一个时区作为时钟本身"
 
 #: contents/ui/configTimeZones.qml
 msgid "Add Time Zones…"
-msgstr ""
+msgstr "添加时区..."
 
 #: contents/ui/configTimeZones.qml
 msgid "Switch displayed time zone by scrolling over clock applet"
-msgstr ""
+msgstr "滚动时钟小部件时切换显示的时区"
 
 #: contents/ui/configTimeZones.qml
 msgid ""
@@ -295,13 +296,13 @@ msgstr ""
 
 #: contents/ui/configTimeZones.qml
 msgid "Add More Timezones"
-msgstr ""
+msgstr "添加更多时区"
 
 #: contents/ui/configTimeZones.qml
 msgid ""
 "At least one time zone needs to be enabled. Your local timezone was enabled "
 "automatically."
-msgstr ""
+msgstr "至少一个时区需要启用，您的本地时区会自动启用。"
 
 #: contents/ui/configTimeZones.qml
 msgid "%1, %2 (%3)"
@@ -313,8 +314,8 @@ msgstr ""
 
 #: contents/ui/main.qml
 msgid "Adjust Date and Time…"
-msgstr ""
+msgstr "调整日期和时间..."
 
 #: contents/ui/main.qml
 msgid "Set Time Format…"
-msgstr ""
+msgstr "设置时间格式..."
