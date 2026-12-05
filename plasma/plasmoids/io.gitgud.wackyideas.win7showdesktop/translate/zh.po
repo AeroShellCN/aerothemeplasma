@@ -18,15 +18,15 @@ msgstr ""
 
 #: metadata.json
 msgid "Show Desktop (Aero)"
-msgstr ""
+msgstr "显示桌面 (Aero)"
 
 #: metadata.json
 msgid "Show the Plasma desktop"
-msgstr ""
+msgstr "显示 Plasma 桌面但是 Aero"
 
 #: contents/config/config.qml
 msgid "General"
-msgstr ""
+msgstr "全局"
 
 #: contents/ui/CommandController.qml
 msgctxt "@action:button"
@@ -80,67 +80,67 @@ msgstr ""
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Look"
-msgstr ""
+msgstr "外观"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Size:"
-msgstr ""
+msgstr "大小："
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "px"
-msgstr ""
+msgstr "像素"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Click"
-msgstr ""
+msgstr "点击"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Run Command"
-msgstr ""
+msgstr "运行命令"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Mouse Wheel"
-msgstr ""
+msgstr "鼠标滚轮"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Run Commands"
-msgstr ""
+msgstr "运行命令"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Scroll Up:"
-msgstr ""
+msgstr "向上滚动："
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Scroll Down:"
-msgstr ""
+msgstr "向下滚动："
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Volume (No UI) (amixer)"
-msgstr ""
+msgstr "音量 (无 UI) (amixer)"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Volume (UI) (qdbus)"
-msgstr ""
+msgstr "音量 (UI) (qdbus)"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Switch Desktop (qdbus)"
-msgstr ""
+msgstr "切换桌面 (qdbus)"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Peek"
-msgstr ""
+msgstr "预览"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Show desktop on hover:"
-msgstr ""
+msgstr "悬浮时显示桌面"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Enable"
-msgstr ""
+msgstr "启用"
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "Peek threshold:"
-msgstr ""
+msgstr "悬浮延迟："
 
 #: contents/ui/config/ConfigGeneral.qml
 msgid "ms"
