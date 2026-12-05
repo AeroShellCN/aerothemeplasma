@@ -11,7 +11,7 @@
             }
         ],
         "Category": "Multimedia",
-        "Description": "调整设备和应用程序的音量",
+        "Description": "Adjust the volume of devices and applications",
         "Description[ar]": "ضبط مستوى صوت الأجهزة والتطبيقات",
         "Description[ast]": "Axusta'l volume de los preseos y de les aplicaciones",
         "Description[bg]": "Регулиране на силата на звука на устройствата и приложенията",
@@ -59,7 +59,7 @@
         "Icon": "audio-volume-high",
         "Id": "io.gitgud.wackyideas.volume",
         "License": "GPL",
-        "Name": "音量合成器",
+        "Name": "Sound Mixer",
         "Name[ar]": "مستوى الصّوت",
         "Name[ast]": "Volume del audiu",
         "Name[az]": "Səs səviyyəsi",

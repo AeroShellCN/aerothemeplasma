@@ -70,7 +70,7 @@ Window {
         mixer.destroy();
     }
 
-    title: "Volume Mixer" + (paSinkFilterModelDefault.defaultSinkName !== "" ? " - " + paSinkFilterModelDefault.defaultSinkName: "")
+    title: i18n("Volume Mixer") + (paSinkFilterModelDefault.defaultSinkName !== "" ? " - " + paSinkFilterModelDefault.defaultSinkName: "")
 
     component CustomGroupBox: QQC2.GroupBox {
         id: gbox
@@ -109,7 +109,7 @@ Window {
         CustomGroupBox {
             id: speaker
 
-            title: "Device"
+            title: i18n("Device")
 
             Layout.fillHeight: true
             Layout.preferredWidth: sinkList.width +
@@ -171,7 +171,7 @@ Window {
             Layout.fillHeight: true
             Layout.fillWidth: true
 
-            title: "Applications"
+            title: i18n("Applications")
 
             QQC2.ScrollView {
                 anchors.fill: parent

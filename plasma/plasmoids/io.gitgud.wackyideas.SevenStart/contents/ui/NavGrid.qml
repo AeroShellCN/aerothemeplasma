@@ -72,7 +72,7 @@ FocusScope {
   Text {
     id: noResults
     opacity: 0.6
-    text: i18n("没有与搜索结果匹配的项。")
+    text: i18n("No items match your search.")
     anchors.fill: parent
     anchors.topMargin: 13
     horizontalAlignment: Text.AlignHCenter

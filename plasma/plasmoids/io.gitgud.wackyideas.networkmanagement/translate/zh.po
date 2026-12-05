@@ -1,0 +1,219 @@
+# Translation of networkmanagement in zh
+# Copyright (C) 2026
+# This file is distributed under the same license as the io.gitgud.wackyideas.networkmanagement package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: io.gitgud.wackyideas.networkmanagement\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasma-"
+"nm&component=applet\n"
+"POT-Creation-Date: 2026-12-06 00:17+0800\n"
+"PO-Revision-Date: 2026-12-06 00:19+0800\n"
+"Last-Translator: Toad114514 <xiaolan2332021@163.com>\n"
+"Language-Team: Chinese (Simplified) <kde-i18n-doc@kde.org>\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: metadata.json
+msgid "Network Management"
+msgstr ""
+
+#: metadata.json
+msgid "Network status and control"
+msgstr ""
+
+#: contents/config/main.xml
+msgid "Last selected details tab (speed, details)"
+msgstr ""
+
+#: contents/ui/ConnectionItem.qml
+msgid "Connect"
+msgstr ""
+
+#: contents/ui/ConnectionItem.qml
+msgid "Disconnect"
+msgstr ""
+
+#: contents/ui/ConnectionItem.qml contents/ui/DetailsWindow.qml
+msgid "Speed"
+msgstr ""
+
+#: contents/ui/ConnectionItem.qml
+msgid "Show Network's QR Code"
+msgstr ""
+
+#: contents/ui/ConnectionItem.qml
+msgid "Configure…"
+msgstr ""
+
+#: contents/ui/ConnectionItem.qml
+msgid "Details"
+msgstr ""
+
+#: contents/ui/ConnectionItem.qml contents/ui/ConnectionListPage.qml
+msgid "Available"
+msgstr ""
+
+#: contents/ui/ConnectionListPage.qml
+msgid "Available connections"
+msgstr ""
+
+#: contents/ui/ConnectionListPage.qml
+msgid "Airplane mode is enabled"
+msgstr ""
+
+#: contents/ui/ConnectionListPage.qml
+msgid "Wireless and mobile networks are deactivated"
+msgstr ""
+
+#: contents/ui/ConnectionListPage.qml
+msgid "Wireless is deactivated"
+msgstr ""
+
+#: contents/ui/ConnectionListPage.qml
+msgid "Mobile network is deactivated"
+msgstr ""
+
+#: contents/ui/ConnectionListPage.qml
+msgid "No matches"
+msgstr ""
+
+#: contents/ui/ConnectionListPage.qml
+msgid "No available connections"
+msgstr ""
+
+#: contents/ui/DetailsText.qml
+msgid "Copy"
+msgstr ""
+
+#: contents/ui/DetailsText.qml
+msgid "Connection"
+msgstr ""
+
+#: contents/ui/DetailsText.qml
+msgid "Activity"
+msgstr ""
+
+#: contents/ui/DetailsText.qml
+msgid "Sent"
+msgstr ""
+
+#: contents/ui/DetailsText.qml
+msgid "Received"
+msgstr ""
+
+#: contents/ui/DetailsText.qml
+msgid "Bytes:"
+msgstr ""
+
+#: contents/ui/DetailsWindow.qml
+msgid "General"
+msgstr ""
+
+#: contents/ui/DetailsWindow.qml
+msgid "Close"
+msgstr ""
+
+#: contents/ui/ListItem.qml
+msgid "Connected"
+msgstr ""
+
+#: contents/ui/PopupDialog.qml
+msgid "Back"
+msgstr ""
+
+#: contents/ui/ShareNetworkQrCodePage.qml
+msgid "Scan this QR code with another device to connect to the \"%1\" network."
+msgstr ""
+
+#: contents/ui/Toolbar.qml
+msgid "Wi-Fi"
+msgstr ""
+
+#: contents/ui/Toolbar.qml
+msgid "Mobile network"
+msgstr ""
+
+#: contents/ui/Toolbar.qml
+msgid "Airplane mode"
+msgstr ""
+
+#: contents/ui/Toolbar.qml
+msgid "Configure network connections…"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
+msgctxt "@info:tooltip"
+msgid ""
+"Current download speed is %1 kibibytes per second; current upload speed is "
+"%2 kibibytes per second"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
+msgid "Graph"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
+msgid "/s"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
+msgid "Upload"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
+msgid "Download"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
+msgid "Status"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Open Network and Sharing Center"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Networks"
+msgstr ""
+
+#: contents/ui/main.qml
+msgctxt "@info:tooltip"
+msgid "Middle-click to turn off Airplane Mode"
+msgstr ""
+
+#: contents/ui/main.qml
+msgctxt "@info:tooltip"
+msgid "Middle-click to turn on Airplane Mode"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Enable Wi-Fi"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Enable Mobile Network"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Enable Airplane Mode"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Hotspot"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Scan Wifi QR Code"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Open Network Login Page…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "&Configure Network Connections…"
+msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.volume\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 02:47+0800\n"
+"POT-Creation-Date: 2026-12-06 00:17+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -76,6 +76,18 @@ msgstr ""
 msgid "Hide default input"
 msgstr ""
 
+#: contents/ui/MixerWindow.qml
+msgid "Volume Mixer"
+msgstr ""
+
+#: contents/ui/MixerWindow.qml
+msgid "Device"
+msgstr ""
+
+#: contents/ui/MixerWindow.qml
+msgid "Applications"
+msgstr ""
+
 #: contents/ui/StreamListItem.qml
 msgid "Stream name not found"
 msgstr ""
@@ -86,6 +98,10 @@ msgstr ""
 
 #: contents/ui/main.qml
 msgid "No output or input devices found"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Mixer"
 msgstr ""
 
 #: contents/ui/main.qml

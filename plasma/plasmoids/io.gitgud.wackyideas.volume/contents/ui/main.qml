@@ -34,7 +34,7 @@ PlasmoidItem {
     property bool volumeFeedback: config.audioFeedback
     property bool globalMute: config.globalMute
     property bool globalMuteSources: config.globalMuteSources
-    property string displayName: i18n("音频音量")
+    property string displayName: i18n("Audio Volume")
     property QtObject draggedStream: null
     property QtObject mixerWindow: null
 
@@ -42,13 +42,13 @@ PlasmoidItem {
 
     // DEFAULT_SINK_NAME in module-always-sink.c
     readonly property string dummyOutputName: "auto_null"
-    readonly property string noDevicePlaceholderMessage: i18n("没有输出或输入设备")
+    readonly property string noDevicePlaceholderMessage: i18n("No output or input devices found")
 
     switchHeight: Layout.minimumHeight
     switchWidth: Layout.minimumWidth
 
     Plasmoid.icon: PreferredDevice.sink && !isDummyOutput(PreferredDevice.sink) ? AudioIcon.forVolume(volumePercent(PreferredDevice.sink.volume), PreferredDevice.sink.muted, "") : AudioIcon.forVolume(0, true, "")
-    Plasmoid.title: "Mixer"
+    Plasmoid.title: i18n("Mixer")
 
     toolTipMainText: {
         var sink = PreferredDevice.sink
@@ -57,9 +57,9 @@ PlasmoidItem {
         }
 
         if (sink.muted) {
-            return i18n("扬声器：静音");
+            return i18n("Volume: Muted");
         } else {
-            return i18n("扬声器：%1%", volumePercent(sink.volume));
+            return i18n("Volume: %1%", volumePercent(sink.volume));
         }
     }
     toolTipSubText: {
@@ -70,9 +70,9 @@ PlasmoidItem {
         }
 
         if (paSinkFilterModel.count > 0) {
-            lines.push(main.globalMute ? i18n("鼠标中键取消静音")
-            : i18n("鼠标中键静音所有音频"));
-            lines.push(i18n("滚动调整音量"));
+            lines.push(main.globalMute ? i18n("Middle-click to unmute")
+            : i18n("Middle-click to mute all audio"));
+            lines.push(i18n("Scroll to adjust volume"));
         } else {
             lines.push(main.noDevicePlaceholderMessage);
         }
@@ -93,7 +93,7 @@ PlasmoidItem {
             return pulseObject.name
         }
 
-        return i18n("找不到设备名称")
+        return i18n("Device name not found")
     }
 
     function isDummyOutput(output) {
@@ -345,14 +345,14 @@ PlasmoidItem {
 
     Plasmoid.contextualActions: [
         PlasmaCore.Action {
-            text: i18n("打开音频合成器")
+            text: i18n("Open Volume Mixer")
             onTriggered: {
                 mixerWindow = Qt.createQmlObject("MixerWindow {}", main);
                 mixerWindow.visible = true;
             }
         },
         PlasmaCore.Action {
-            text: i18n("突破最大音量")
+            text: i18n("Raise maximum volume")
             checkable: true
             checked: config.raiseMaximumVolume
             onTriggered: {
@@ -361,7 +361,7 @@ PlasmoidItem {
             }
         },
         PlasmaCore.Action {
-            text: i18n("强制静音所有回放设备")
+            text: i18n("Force mute all playback devices")
             icon.name: "audio-volume-muted"
             checkable: true
             checked: globalMute
@@ -370,7 +370,7 @@ PlasmoidItem {
             }
         },
         PlasmaCore.Action {
-            text: i18n("强制静音所有输入设备")
+            text: i18n("Force mute all input devices")
             icon.name: "microphone-sensitivity-muted" + (Qt.application.layoutDirection === Qt.RightToLeft ? "-rtl" : "");
             checkable: true
             checked: globalMuteSources
@@ -379,7 +379,7 @@ PlasmoidItem {
             }
         },
         PlasmaCore.Action {
-            text: i18n("显示虚拟设备")
+            text: i18n("Show virtual devices")
             icon.name: "audio-card"
             checkable: true
             checked: plasmoid.configuration.showVirtualDevices
@@ -387,7 +387,7 @@ PlasmoidItem {
         },
         PlasmaCore.Action {     // Move this here so that the action stays visible, thus retaining functionality, you should probably change these somewhat closer to what Win 7 and Vista have here
             id: configureAction
-            text: i18n("配置音频设备(&C)...")
+            text: i18n("&Configure Audio Devices…")
             icon.name: "configure"
             visible: KConfig.KAuthorized.authorizeControlModule("kcm_pulseaudio")
             onTriggered: KCMUtils.KCMLauncher.openSystemSettings("kcm_pulseaudio")

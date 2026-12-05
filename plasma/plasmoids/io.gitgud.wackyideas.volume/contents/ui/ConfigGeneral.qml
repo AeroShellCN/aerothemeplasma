@@ -79,28 +79,28 @@ KCM.SimpleKCM {
 
         CustomGroupBox {
             Layout.fillWidth: true
-            title: i18n("全局设定")
+            title: i18n("General tweaks")
 
             ColumnLayout {
                 CheckBox {
                     id: showDeviceName
-                    text: i18n("显示设备名称而不是占位符")
+                    text: i18n("Show device name instead of placeholder")
                 }
             }
         }
 
         CustomGroupBox {
             Layout.fillWidth: true
-            title: i18n("弹出设定")
+            title: i18n("Flyout tweaks")
 
             ColumnLayout {
                 CheckBox {
                     id: showLabels
-                    text: i18n("在图标下方显示标签")
+                    text: i18n("Show labels under icons")
                 }
                 CheckBox {
                     id: hideDefaultInput
-                    text: i18n("隐藏默认输入")
+                    text: i18n("Hide default input")
                 }
             }
         }

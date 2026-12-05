@@ -101,7 +101,7 @@ KCM.SimpleKCM {
             id: orbGroup
 
 
-            title: i18n("开始按钮纹理")
+            title: i18n("Orb texture")
 
             Layout.fillWidth: true
 
@@ -117,7 +117,7 @@ KCM.SimpleKCM {
                 RowLayout {
 
                     Text {
-                        text: i18n("开始按钮大小 (0 为默认/无缩放):")
+                        text: i18n("Orb size (0 for default/no scaling):")
                     }
                     SpinBox{
                         id: orbWidth
@@ -133,7 +133,7 @@ KCM.SimpleKCM {
         CustomGroupBox {
             Layout.fillWidth: true
 
-            title: i18n("行为")
+            title: i18n("Behavior")
 
             //flat: false
 
@@ -142,7 +142,7 @@ KCM.SimpleKCM {
                 RowLayout {
                     visible: false
                     Label {
-                        text: i18n("显示软件格式为：")
+                        text: i18n("Show applications as:")
                     }
 
                     ComboBox {
@@ -150,7 +150,7 @@ KCM.SimpleKCM {
 
                         Layout.fillWidth: true
 
-                        model: [i18n("仅名字"), i18n("仅描述"), i18n("名字 (描述)"), i18n("描述 (名字)")]
+                        model: [i18n("Name only"), i18n("Description only"), i18n("Name (Description)"), i18n("Description (Name)")]
                     }
                 }
 
@@ -158,37 +158,37 @@ KCM.SimpleKCM {
                     id: switchCategoriesOnHover
 
                     visible: false
-                    text: i18n("悬浮时切换分类")
+                    text: i18n("Switch categories on hover")
                 }
                 CheckBox {
                     id: useExtraRunners
                     visible: false
-                    text: i18n("展开搜索到书签、文件和邮件")
+                    text: i18n("Expand search to bookmarks, files and emails")
                 }
                 CheckBox {
                     id: stickOutOrb
 
-                    text: i18n("为更短的任务栏启用浮动开始按钮")
+                    text: i18n("Enable floating orb for shorter taskbars")
                 }
                 CheckBox {
                     id: showRecentsView
-                    text: i18n("显示最近程序")
+                    text: i18n("Show recent programs")
                     visible: false
                 }
                 CheckBox {
                     id: useFullName
-                    text: i18n("显示完整名字");
+                    text: i18n("Display full name");
                 }
                 CheckBox {
                     id: useGenericIcons
-                    text: i18n("分类使用通用的文件夹图标");
+                    text: i18n("Display generic folder icons for categories");
                 }
                 RowLayout{
                     Layout.fillWidth: true
 
                     Label {
                         Layout.leftMargin: Kirigami.Units.smallSpacing
-                        text: i18n("近期程序的显示数量:")
+                        text: i18n("Number of recent programs to display:")
                     }
                     SpinBox{
                         id: numberRows
@@ -201,24 +201,24 @@ KCM.SimpleKCM {
 
         CustomGroupBox {
             Layout.fillWidth: true
-            title: i18n("设定")
+            title: i18n("Tweaks")
 
             ColumnLayout {
                 CheckBox {
                     id: accurateSearchBar
-                    text: i18n("在搜索文本框上应用不均匀填充")
+                    text: i18n("Apply uneven padding on the search text box")
                 }
                 CheckBox {
                     id: offsetFloatingOrb
-                    text: i18n("浮动开始按钮偏移到任务栏")
+                    text: i18n("Offset floating orb into the taskbar")
                 }
                 CheckBox {
                     id: enableShadow
-                    text: i18n("启用阴影效果")
+                    text: i18n("Enable shadow")
                 }
                 RowLayout {
                     Text {
-                        text: i18n("选择“运行”所打开的运行器")
+                        text: i18n("Choose runner for the 'Run' entry")
                     }
                     ComboBox {
                         id: defaultRunnerApp

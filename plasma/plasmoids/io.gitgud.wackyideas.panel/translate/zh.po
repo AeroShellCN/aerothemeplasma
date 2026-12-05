@@ -5,30 +5,38 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.panel\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasmashell&component=Panel\n"
-"POT-Creation-Date: 2026-12-04 03:00+0800\n"
-"PO-Revision-Date: 2026-12-04 03:00+0800\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?"
+"product=plasmashell&component=Panel\n"
+"POT-Creation-Date: 2026-12-06 00:17+0800\n"
+"PO-Revision-Date: 2026-12-06 00:19+0800\n"
 "Last-Translator: Toad114514 <xiaolan2332021@163.com>\n"
-"Language-Team: zh <LL@li.org>\n"
+"Language-Team: Chinese (Simplified) <kde-i18n-doc@kde.org>\n"
 "Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
+#: metadata.json
 msgid "Panel"
 msgstr "面板"
 
+#: contents/config/main.xml
 msgid "encoded order of items"
 msgstr "条目的编码顺序"
 
+#: contents/ui/ConfigOverlay.qml
 msgid "Remove"
 msgstr "移除"
 
+#: contents/ui/ConfigOverlay.qml
 msgid "Configure…"
 msgstr "配置…"
 
+#: contents/ui/ConfigOverlay.qml
 msgid "Show Alternatives…"
 msgstr "显示替代项…"
 
+#: contents/ui/ConfigOverlay.qml
 msgid "Spacer width"
 msgstr "间隔宽度"

@@ -5,37 +5,47 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.keyboardlayout\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasmashell&component=Keyboard%20Layout\n"
-"POT-Creation-Date: 2026-12-04 03:00+0800\n"
-"PO-Revision-Date: 2026-12-04 03:00+0800\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?"
+"product=plasmashell&component=Keyboard%20Layout\n"
+"POT-Creation-Date: 2026-12-06 00:17+0800\n"
+"PO-Revision-Date: 2026-12-06 00:19+0800\n"
 "Last-Translator: Toad114514 <xiaolan2332021@163.com>\n"
-"Language-Team: zh <LL@li.org>\n"
+"Language-Team: Chinese (Simplified) <kde-i18n-doc@kde.org>\n"
 "Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
+#: metadata.json
 msgid "Keyboard Layout Switcher"
 msgstr "键盘布局切换器"
 
+#: metadata.json
 msgid "Show/switch keyboard layout"
 msgstr "显示/切换键盘布局"
 
+#: contents/config/main.xml
 msgid "Whether to show text, a flag, or both on the compact representation."
 msgstr "在紧凑表示中显示文字、旗帜还是两者都显示。"
 
+#: contents/config/config.qml
 msgid "General"
 msgstr "常规"
 
+#: contents/ui/configGeneral.qml
 msgid "Display style:"
 msgstr "显示样式："
 
+#: contents/ui/configGeneral.qml
 msgctxt "@info:placeholder Make this translation as short as possible"
 msgid "No flag available"
 msgstr "无旗帜"
 
+#: contents/ui/configGeneral.qml
 msgid "Layouts:"
 msgstr "布局："
 
+#: contents/ui/configGeneral.qml
 msgid "Configure…"
 msgstr "配置…"

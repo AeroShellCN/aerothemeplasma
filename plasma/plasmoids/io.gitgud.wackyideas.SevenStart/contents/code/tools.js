@@ -52,11 +52,11 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
             var action = {};
 
             if (favoriteModel.isFavorite(favoriteId)) {
-                action.text = i18n("从收藏夹中移除");
+                action.text = i18n("Remove from Favorites");
                 action.icon = "list-remove";
                 action.actionId = "_kicker_favorite_remove";
             } else if (favoriteModel.maxFavorites == -1 || favoriteModel.count < favoriteModel.maxFavorites) {
-                action.text = i18n("添加到收藏夹");
+                action.text = i18n("Add to Favorites");
                 action.icon = "bookmark-new";
                 action.actionId = "_kicker_favorite_add";
             } else {
@@ -78,7 +78,7 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
                 !(linkedActivities.indexOf(":global") === -1);
 
             actions.push({
-                text      : i18n("所有活动"),
+                text      : i18n("On All Activities"),
                 checkable : true,
 
                 actionId  : linkedToAllActivities ?
@@ -128,7 +128,7 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
 
             // Adding the item to link/unlink to the current activity
 
-            addActivityItem(favoriteModel.activities.currentActivity, i18n("仅当前活动"));
+            addActivityItem(favoriteModel.activities.currentActivity, i18n("On The Current Activity"));
 
             actions.push({
                 type: "separator",
@@ -142,7 +142,7 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
             });
 
             return [{
-                text       : i18n("显示收藏夹"),
+                text       : i18n("Show In Favorites"),
                 icon       : "favorite",
                 subActions : actions
             }];
@@ -151,11 +151,11 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
         var action = {};
 
         if (favoriteModel.isFavorite(favoriteId)) {
-            action.text = i18n("从收藏夹中移除");
+            action.text = i18n("Remove from Favorites");
             action.icon = "list-remove";
             action.actionId = "_kicker_favorite_remove";
         } else if (favoriteModel.maxFavorites == -1 || favoriteModel.count < favoriteModel.maxFavorites) {
-            action.text = i18n("添加到收藏夹");
+            action.text = i18n("Add to Favorites");
             action.icon = "bookmark-new";
             action.actionId = "_kicker_favorite_add";
         } else {

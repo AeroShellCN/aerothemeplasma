@@ -62,7 +62,7 @@ ColumnLayout {
         //Layout.topMargin: -Kirigami.Units.smallSpacing+1
         PlasmaComponents3.Label {
             font: Kirigami.Theme.defaultFont
-            text: "Graph"
+            text: i18n("Graph")
             textFormat: Text.PlainText
             color: "black"
         }
@@ -205,7 +205,7 @@ ColumnLayout {
         spacing: Kirigami.Units.largeSpacing+1
         PlasmaComponents3.Label {
             font: Kirigami.Theme.defaultFont
-            text: "Status"
+            text: i18n("Status")
             textFormat: Text.PlainText
             color: "black"
         }

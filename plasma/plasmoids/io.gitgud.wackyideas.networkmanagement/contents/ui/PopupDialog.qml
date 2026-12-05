@@ -125,7 +125,7 @@ PlasmaExtras.Representation {
         anchors.bottom: parent.bottom
         anchors.bottomMargin: Kirigami.Units.largeSpacing
         //Layout.alignment: Qt.AlignRight | Qt.AlignBottom
-        text: "Back"
+        text: i18n("Back")
         visible: stack.depth > 1
         onClicked: {
             stack.pop()

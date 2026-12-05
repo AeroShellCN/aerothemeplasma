@@ -7,7 +7,7 @@
 
   <group name="General">
     <entry name="displayStyle" type="Enum">
-      <label>在紧凑表示中显示文字、旗帜还是两者都显示。</label>
+      <label>Whether to show text, a flag, or both on the compact representation.</label>
       <choices>
         <choice name="Label"/>
         <choice name="Flag"/>

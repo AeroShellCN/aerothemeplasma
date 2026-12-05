@@ -2,7 +2,7 @@
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
         "Category": "Application Launchers",
-        "Description": "仿 Win7 开始按钮的应用程序菜单",
+        "Description": "Open application menu",
         "EnabledByDefault": true,
         "Icon": "start-here-kde",
         "Id": "io.gitgud.wackyideas.SevenStart",

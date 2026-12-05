@@ -83,7 +83,7 @@ Window {
             spacing: 0
             property bool isCurrentIndex: (TabBar.index === tabs.currentIndex)
             contentItem: Text { // All this just to make the sizing correct
-                text: "General"
+                text: i18n("General")
                 verticalAlignment: Text.AlignVCenter
                 horizontalAlignment: Text.AlignHCenter
             }
@@ -115,7 +115,7 @@ Window {
                 visible: !parent.isCurrentIndex
             }
             contentItem: Text {
-                text: "Speed"
+                text: i18n("Speed")
                 verticalAlignment: Text.AlignVCenter
                 horizontalAlignment: Text.AlignHCenter
             }
@@ -161,7 +161,7 @@ Window {
         anchors.bottomMargin: Kirigami.Units.largeSpacing
         width: 73
         height: 21
-        text: "Close"
+        text: i18n("Close")
         onClicked: {
             detailsWindow.close();
         }

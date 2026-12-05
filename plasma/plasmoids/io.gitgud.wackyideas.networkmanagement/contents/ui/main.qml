@@ -69,7 +69,7 @@ PlasmoidItem {
         || Plasmoid.location === PlasmaCore.Types.LeftEdge)
     property alias planeModeSwitchAction: planeAction
 
-    Plasmoid.title: "Open Network and Sharing Center"
+    Plasmoid.title: i18n("Open Network and Sharing Center")
     toolTipMainText: i18n("Networks")
     toolTipSubText: {
         const activeConnections = networkStatus.activeConnections;

@@ -22,9 +22,9 @@ Item {
     property var firstCategory:
     [
         {
-            name: i18n("Home 目录"),
+            name: i18n("Home directory"),
             itemText: Plasmoid.configuration.useFullName ? kuser.fullName : kuser.loginName,
-            description: i18n("打开个人文件夹。"),
+            description: i18n("Open your personal folder."),
             itemIcon: "user-home",
             itemIconFallback: "unknown",
             executableString: StandardPaths.writableLocation(StandardPaths.HomeLocation),
@@ -32,9 +32,9 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("文档"),
-            itemText: i18n("文档"),
-            description: i18n("访问信件，报告，便笺以及其他类型的文档。"),
+            name: i18n("Documents"),
+            itemText: i18n("Documents"),
+            description: i18n("Access letters, reports, notes and other kinds of documents."),
             itemIcon: "library-txt",
             itemIconFallback: "folder-library",
             executableString: StandardPaths.writableLocation(StandardPaths.DocumentsLocation),
@@ -42,9 +42,9 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("图片"),
-            itemText: i18n("图片"),
-            description: i18n("查看和组织数字图片。"),
+            name: i18n("Pictures"),
+            itemText: i18n("Pictures"),
+            description: i18n("View and organize digital pictures"),
             itemIcon: "library-images",
             itemIconFallback: "folder-image",
             executableString: StandardPaths.writableLocation(StandardPaths.PicturesLocation),
@@ -52,9 +52,9 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("音乐"),
-            itemText: i18n("音乐"),
-            description: i18n("播放音乐和其他音频文件。"),
+            name: i18n("Music"),
+            itemText: i18n("Music"),
+            description: i18n("Play music and other audio files."),
             itemIcon: "library-music",
             itemIconFallback: "folder-music",
             executableString: StandardPaths.writableLocation(StandardPaths.MusicLocation),
@@ -62,9 +62,9 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("视频"),
-            itemText: i18n("视频"),
-            description: i18n("观看家庭电影和其他数字视频。"),
+            name: i18n("Videos"),
+            itemText: i18n("Videos"),
+            description: i18n("Watch home movies and other digital videos."),
             itemIcon: "library-video",
             itemIconFallback: "folder-videos",
             executableString: StandardPaths.writableLocation(StandardPaths.MoviesLocation),
@@ -72,9 +72,9 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("下载"),
-            itemText: i18n("下载"),
-            description: i18n("查找 Internet 下载以及最喜欢的网页链接。"),
+            name: i18n("Downloads"),
+            itemText: i18n("Downloads"),
+            description: i18n("Find Internet downloads and links to favorite websites."),
             itemIcon: "folder-download",
             itemIconFallback: "folder-download",
             executableString: StandardPaths.writableLocation(StandardPaths.DownloadLocation),
@@ -86,9 +86,9 @@ Item {
     property var secondCategory:
     [
         {
-            name: i18n("游戏"),
-            itemText: i18n("游戏"),
-            description: i18n("在计算机上运行和管理游戏。"),
+            name: i18n("Games"),
+            itemText: i18n("Games"),
+            description: i18n("Play and manage games on your computer."),
             itemIcon: "applications-games",
             itemIconFallback: "folder-games",
             executableString: "applications:///Games/",
@@ -96,8 +96,8 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("最近文件"),
-            itemText: i18n("最近文件"),
+            name: i18n("Recent Items"),
+            itemText: i18n("Recent Items"),
             description: "",
             itemIcon: "document-open-recent",
             itemIconFallback: "folder-documents",
@@ -106,9 +106,9 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("计算机"),
-            itemText: i18n("计算机"),
-            description: i18n("查看连接到计算机的磁盘驱动器和其他硬件。"),
+            name: i18n("Computer"),
+            itemText: i18n("Computer"),
+            description: i18n("See the disk drives and other hardware connected to your computer."),
             itemIcon: "computer",
             itemIconFallback: "unknown",
             executableString: "file:///.",
@@ -116,9 +116,9 @@ Item {
             executeProgram: false
         },
         {
-            name: i18n("网络"),
-            itemText: i18n("网络"),
-            description: i18n("访问网络中的计算机和设备。"),
+            name: i18n("Network"),
+            itemText: i18n("Network"),
+            description: i18n("Access the computers and devices that are on your network."),
             itemIcon: "folder-network",
             itemIconFallback: "network-server",
             executableString: "remote:/",
@@ -129,9 +129,9 @@ Item {
     property var thirdCategory:
     [
         {
-            name: i18n("控制面板"),
-			itemText: i18n("控制面板"),
-            description: i18n("更改您的计算机设置并自定义其功能。"),
+            name: i18n("Control Panel"),
+			itemText: i18n("Control Panel"),
+            description: i18n("Change settings and customize the functionality of your computer."),
 			itemIcon: "preferences-system",
 			itemIconFallback: "preferences-desktop",
 			executableString: "systemsettings",
@@ -139,9 +139,9 @@ Item {
             menuModel: null,
         },
         {
-            name: i18n("设备和打印机"),
-			itemText: i18n("设备和打印机"),
-            description: i18n("查看和管理设备、打印机和打印作业"),
+            name: i18n("Devices and Printers"),
+			itemText: i18n("Devices and Printers"),
+            description: i18n("View and manage devices, printers and print jobs"),
 			itemIcon: "input_devices_settings",
 			itemIconFallback: "printer",
 			executableString: "systemsettings kcm_printer_manager",
@@ -149,9 +149,9 @@ Item {
             menuModel: null,
         },
         {
-            name: i18n("默认程序"),
-			itemText: i18n("默认程序"),
-            description: i18n("选择用于 Web 浏览、收发电子邮件、播放音乐和其他活动的默认程序。"),
+            name: i18n("Default Programs"),
+			itemText: i18n("Default Programs"),
+            description: i18n("Choose default programs for web browsing, e-mail, playing music, and other activities."),
 			itemIcon: "preferences-desktop-default-applications",
 			itemIconFallback: "application-x-executable",
 			executableString: "systemsettings kcm_componentchooser",
@@ -159,9 +159,9 @@ Item {
             menuModel: null,
         },
         {
-            name: i18n("帮助与支持"),
-			itemText: i18n("帮助与支持"),
-            description: i18n("查找帮助主题、教程、疑难解答和其他支持服务。"),
+            name: i18n("Help and Support"),
+			itemText: i18n("Help and Support"),
+            description: i18n("Find Help topics, tutorials, troubleshooting, and other support services."),
 			itemIcon: "help-browser",
 			itemIconFallback: "system-help",
 			executableString: "https://develop.kde.org/docs/",
@@ -169,9 +169,9 @@ Item {
             menuModel: null,
         },
         {
-            name: i18n("运行"),
-			itemText: i18n("运行..."),
-            description: i18n("打开一个程序、文件夹、文档或网站。"),
+            name: i18n("Run"),
+			itemText: i18n("Run..."),
+            description: i18n("Opens a program, folder, document, or web site."),
 			itemIcon: "krunner",
 			itemIconFallback: "system-run",
 			executableString: Plasmoid.configuration.defaultRunnerApp,

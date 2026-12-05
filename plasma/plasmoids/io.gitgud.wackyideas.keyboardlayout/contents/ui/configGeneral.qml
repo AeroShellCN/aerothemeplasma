@@ -28,7 +28,7 @@ SimpleKCM {
     Kirigami.FormLayout {
         RadioButton {
             id: showLabel
-            Kirigami.FormData.label: i18n("显示样式：")
+            Kirigami.FormData.label: i18n("Display style:")
             text: root.displayName.length > 0 ? root.displayName: root.layoutShortName
             checked: cfg_displayStyle === 0
             onToggled: cfg_displayStyle = 0;
@@ -67,7 +67,7 @@ SimpleKCM {
                         source: "emblem-warning"
                     }
                     Label {
-                        text: i18nc("@info:placeholder Make this translation as short as possible", "无旗帜")
+                        text: i18nc("@info:placeholder Make this translation as short as possible", "No flag available")
                     }
                 }
             }
@@ -107,8 +107,8 @@ SimpleKCM {
         }
 
         Button {
-            Kirigami.FormData.label: i18n("布局：")
-            text: i18n("配置…")
+            Kirigami.FormData.label: i18n("Layouts:")
+            text: i18n("Configure…")
             icon.name: "configure"
             onClicked: KCMLauncher.openSystemSettings("kcm_keyboard", "--tab=layouts")
         }

@@ -1,12 +1,14 @@
-# AeroThemePlasma
+# AeroThemePlasma Chinese Ver.
 
 ## Microsoft® Windows™ is a registered trademark of Microsoft® Corporation. This name is used for referential use only, and does not aim to usurp copyrights from Microsoft. Microsoft Ⓒ 2026 All rights reserved. All resources belong to Microsoft Corporation.
 
-## Introduction
+## 介绍
 
 This is a project which aims to recreate the look and feel of Windows 7 as much as possible on KDE Plasma, whilst adapting the design to fit in with modern features provided by KDE Plasma and Linux.
 
-汉化中。。
+这是一个将 KDE Plasma 进行超级无敌爆改成 Windows 7 样式主题的项目，能有多像就有多像，同时带来一些可以提升观感的高级特性
+
+toadXtech64 正在紧张汉化中，目前汉化直接对照原版 Windows 7 的字符串，嗯对
 
 ATP is in constant development and testing, it has been tested on:
 
@@ -15,23 +17,39 @@ ATP is in constant development and testing, it has been tested on:
 - 96 DPI scaling, multi monitor
 - Wayland, X11 (Before Plasma 6.8)
 
+ATP 目前正在测试开发中，已在以下系统上测试过：
+ - Arch Linux x64 btw，和其他乱七八糟的 Arch 发行版
+ - Plasma 6.8.0, KDE Frameworks 6.30.0, Qt 6.11.2
+ - 96 DPI 缩放，多显示器
+ - Wayland, X11 (Plasma 6.8 之前)
+
 ## This software comes "as is" without warranty of any kind. It's always recommended to make backups of your system just in case. I am not responsible for broken systems, please proceed with caution.
+
+## 本软件仅供学习交流使用，请勿用于商业用途。使用本软件造成的任何后果，作者不承担任何责任。请在使用前自行备份系统。
 
 The Plasma 5 version of ATP is available as a tag in this repository, however it is unmaintained and no longer supported.
 
+Plasma 5 版本的 ATP 可在上游仓库找到对应tag，但不会继续维护，嗯对也不会有汉化别想了。
+
 If you find my work valuable consider donating:
+
+如果可以请支持原作者！
 
 <a href='https://ko-fi.com/M4M2NJ9PJ' target='_blank'><img height='42' style='border:0px;height:42px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
 [AeroThemePlasma](https://github.com/aeroshell-desktop/aerothemeplasma) and all of its AeroShell components are available as read-only [GitHub mirrors](https://github.com/aeroshell-desktop/).
 
-## Installation
+## Installation / 安装
 
 See [INSTALL.md](./INSTALL.md) for a detailed installation guide.
 
-## Credits 
+详见 [INSTALL.md](./INSTALL.md)
+
+## Credits / 开发团队
 
 Huge thanks to everyone who helped out along the way by contributing, testing, providing suggestions and generally making ATP possible:
+
+感谢以下神秘外国佬做出的（代码/测试/提供鬼点子）巨大贡献让 ATP 成为了可能！
 
 ### Forked code
 
@@ -69,10 +87,14 @@ Huge thanks to everyone who helped out along the way by contributing, testing, p
 
 If you with to contribute in any way, please read [CONTRIBUTING](./CONTRIBUTING.md) for more details.
 
+更多贡献，请 [CONTRIBUTING](./CONTRIBUTING.md)
+
 ### Cool projects you should really check out
 
+其他超帅的可以提高 Aero 氛围感的项目：
+
 - [Geckium](https://github.com/angelbruni/Geckium) by AngelBruni
-- [Aero UserChrome](https://gitgud.io/souris/aero-userchrome) by Souris (Geckium in combination with Aero UserChrome works well with AeroThemePlasma)
+- [Aero UserChrome](https://gitgud.io/souris/aero-userchrome) by Souris (Geckium 与 A​​ero UserChrome 结合使用，与 AeroThemePlasma 配合良好)
 - [VistaThemePlasma](https://gitgud.io/aeroshell/vtp/vistathemeplasma/) by catpswin56
 - [LonghornThemePlasma](https://gitgud.io/catpswin56/longhornthemeplasma) by catpswin56
 - [VB1ThemePlasma](https://gitgud.io/catpswin56/vista-beta-plasma) by catpswin56
@@ -82,9 +104,11 @@ If you with to contribute in any way, please read [CONTRIBUTING](./CONTRIBUTING.
 - [Ice2K.sys](https://toiletflusher.neocities.org/ice2k/) by 0penrc
 - [AeroThemePlasma-Nix](https://github.com/nyakase/aerothemeplasma-nix/) by [nyakase](https://github.com/nyakase)
 
-## Vista variant
+## Vista variant / Win Vista 变种
 
 Initially I wanted to make a Vista variant of AeroThemePlasma but [catpswin56](https://gitgud.io/catpswin56) beat me to it, use [VistaThemePlasma](https://gitgud.io/aeroshell/vtp/vistathemeplasma) if you want a Vista theme.
+
+这个没做汉化eee
 
 ## Aero apps for AeroThemePlasma
 To install most of these, the commands to run after cloning are: 
@@ -117,7 +141,9 @@ sudo cmake --install build
 - [libAeroQt](https://gitgud.io/atmk/libaero-qt) -- Re-usable QtWidgets and QML components for writing Aero apps. Also contains function to make glassy window headers.
 - [SARibbon](https://github.com/czyt1988/SARibbon) -- Ribbon control for Qt. Gets styled by libAeroQt.
 
-## Screenshots
+## Screenshots / 截图来袭！！
+
+后面会替换成汉化版本的截图
 
 ### Desktop
 

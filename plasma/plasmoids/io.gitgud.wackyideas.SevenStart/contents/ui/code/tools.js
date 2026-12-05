@@ -41,11 +41,11 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
         var action = {};
 
         if (favoriteModel.isFavorite(favoriteId)) {
-            action.text = i18n("锁定");
+            action.text = i18n("Unpin from Start Menu");
             //action.icon = "pin";
             action.actionId = "_kicker_favorite_remove";
         } else if (favoriteModel.maxFavorites === -1 || favoriteModel.count < favoriteModel.maxFavorites) {
-            action.text = i18n("固定到开始菜单");
+            action.text = i18n("Pin to Start Menu");
             //action.icon = "bookmark-new";
             action.actionId = "_kicker_favorite_add";
         } else {
@@ -69,7 +69,7 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
             !(linkedActivities.indexOf(":global") === -1);
 
             actions.push({
-                text      : i18n("所有活动"),
+                text      : i18n("On All Activities"),
                          checkable : true,
 
                          actionId  : linkedToAllActivities ?
@@ -119,7 +119,7 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
 
             // Adding the item to link/unlink to the current activity
 
-            addActivityItem(favoriteModel.activities.currentActivity, i18n("当前活动"));
+            addActivityItem(favoriteModel.activities.currentActivity, i18n("On the Current Activity"));
 
             actions.push({
                 type: "separator",
@@ -133,7 +133,7 @@ function createFavoriteActions(i18n, favoriteModel, favoriteId) {
             });
 
             return [{
-                text       : i18n("固定到开始菜单"),
+                text       : i18n("Pin to Start Menu"),
                 subActions : actions
             }];
         }

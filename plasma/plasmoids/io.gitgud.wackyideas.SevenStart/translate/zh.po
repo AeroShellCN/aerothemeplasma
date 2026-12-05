@@ -1,20 +1,20 @@
-# Translation of SevenStart in LANGUAGE
+# Translation of SevenStart in zh
 # Copyright (C) 2026
 # This file is distributed under the same license as the io.gitgud.wackyideas.SevenStart package.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.SevenStart\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 02:47+0800\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: zh_CN <LL@li.org>\n"
-"Language: zh_CN \n"
+"POT-Creation-Date: 2026-12-06 00:17+0800\n"
+"PO-Revision-Date: 2026-12-06 00:19+0800\n"
+"Last-Translator: Toad114514 <xiaolan2332021@163.com>\n"
+"Language-Team: Chinese (Simplified) <kde-i18n-doc@kde.org>\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: metadata.json
 msgid "Seven Start"
@@ -28,8 +28,7 @@ msgstr "仿 Win7 开始按钮的应用程序菜单"
 msgid ""
 "The plugin id's of additional KRunner plugins to use. Only used if "
 "useExtraRunners is true."
-msgstr "此插件 id 为额外的 KRunner 插件。仅在"
-"useExtraRunners 为 true 时使用。"
+msgstr "此插件 id 为额外的 KRunner 插件。仅在useExtraRunners 为 true 时使用。"
 
 #: contents/config/main.xml
 msgid "Whether to switch between menu categories by hovering them."
@@ -176,7 +175,8 @@ msgid ""
 "Customize the way the menu orb looks like using ClassicShell/OpenShell-"
 "compatible PNG resources.\n"
 "Only orb textures with three frames are supported."
-msgstr "自定义菜单圆球让其看起来兼容 ClassicShell/OpenShell PNG 资源。\n"
+msgstr ""
+"自定义菜单圆球让其看起来兼容 ClassicShell/OpenShell PNG 资源。\n"
 "仅支持三帧的圆球纹理"
 
 #: contents/ui/IconPicker.qml
@@ -192,6 +192,10 @@ msgstr "重置"
 #: contents/ui/MenuRepresentation.qml
 msgid "All Programs"
 msgstr "所有程序"
+
+#: contents/ui/MenuRepresentation.qml
+msgid "Back"
+msgstr ""
 
 #: contents/ui/MenuRepresentation.qml
 msgid " Search programs and files"

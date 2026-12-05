@@ -23,12 +23,12 @@ import org.kde.plasma.configuration 2.0
 
 ConfigModel {
     ConfigCategory {
-         name: i18n("全局")
+         name: i18n("General")
          icon: "preferences-desktop-plasma-theme"
          source: "ConfigGeneral.qml"
     }
     ConfigCategory {
-         name: i18n("侧边栏")
+         name: i18n("Side panel")
          icon: "menu_new"
          source: "ConfigSidepanel.qml"
     }

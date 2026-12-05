@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: io.gitgud.wackyideas.networkmanagement\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org/enter_bug.cgi?product=plasma-"
 "nm&component=applet\n"
-"POT-Creation-Date: 2026-12-04 02:47+0800\n"
+"POT-Creation-Date: 2026-12-06 00:17+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -37,7 +37,7 @@ msgstr ""
 msgid "Disconnect"
 msgstr ""
 
-#: contents/ui/ConnectionItem.qml
+#: contents/ui/ConnectionItem.qml contents/ui/DetailsWindow.qml
 msgid "Speed"
 msgstr ""
 
@@ -109,8 +109,20 @@ msgstr ""
 msgid "Bytes:"
 msgstr ""
 
+#: contents/ui/DetailsWindow.qml
+msgid "General"
+msgstr ""
+
+#: contents/ui/DetailsWindow.qml
+msgid "Close"
+msgstr ""
+
 #: contents/ui/ListItem.qml
 msgid "Connected"
+msgstr ""
+
+#: contents/ui/PopupDialog.qml
+msgid "Back"
 msgstr ""
 
 #: contents/ui/ShareNetworkQrCodePage.qml
@@ -141,6 +153,10 @@ msgid ""
 msgstr ""
 
 #: contents/ui/TrafficMonitor.qml
+msgid "Graph"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
 msgid "/s"
 msgstr ""
 
@@ -150,6 +166,14 @@ msgstr ""
 
 #: contents/ui/TrafficMonitor.qml
 msgid "Download"
+msgstr ""
+
+#: contents/ui/TrafficMonitor.qml
+msgid "Status"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Open Network and Sharing Center"
 msgstr ""
 
 #: contents/ui/main.qml
