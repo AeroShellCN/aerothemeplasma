@@ -78,15 +78,15 @@ msgstr "隐藏默认输入"
 
 #: contents/ui/MixerWindow.qml
 msgid "Volume Mixer"
-msgstr ""
+msgstr "音量合成器"
 
 #: contents/ui/MixerWindow.qml
 msgid "Device"
-msgstr ""
+msgstr "设备"
 
 #: contents/ui/MixerWindow.qml
 msgid "Applications"
-msgstr ""
+msgstr "应用程序"
 
 #: contents/ui/StreamListItem.qml
 msgid "Stream name not found"
@@ -102,7 +102,7 @@ msgstr "没有输出或输入设备"
 
 #: contents/ui/main.qml
 msgid "Mixer"
-msgstr ""
+msgstr "合成器"
 
 #: contents/ui/main.qml
 msgid "Volume: Muted"
