@@ -33,55 +33,55 @@ msgstr ""
 
 #: contents/ui/BatteryItem.qml
 msgid "plugged in"
-msgstr ""
+msgstr "插入"
 
 #: contents/ui/BatteryItem.qml
 msgid "not plugged in"
-msgstr ""
+msgstr "未插入"
 
 #: contents/ui/BatteryItem.qml
 msgid "Health: %1%"
-msgstr ""
+msgstr "健康度：%1%"
 
 #: contents/ui/BatteryItem.qml
 msgid "Type: %1"
-msgstr ""
+msgstr "类型：%1"
 
 #: contents/ui/BatteryItem.qml
 msgctxt "Battery is fully charged"
 msgid "Fully charged (%1%)"
-msgstr ""
+msgstr "电量充满 (%1%)"
 
 #: contents/ui/BatteryItem.qml
 msgid "%1% available"
-msgstr ""
+msgstr "%1% 可用"
 
 #: contents/ui/BatteryItem.qml
 msgid "not charging"
-msgstr ""
+msgstr "未充电"
 
 #: contents/ui/BatteryItem.qml
 msgid "charging"
-msgstr ""
+msgstr "充电中"
 
 #: contents/ui/BatteryItem.qml
 msgid "%1% available (plugged in, %2)"
-msgstr ""
+msgstr "%1% 可用 (插入，%2)"
 
 #: contents/ui/BatteryItem.qml
 msgctxt "Battery is discharging"
 msgid "%1 (%2%) remaining"
-msgstr ""
+msgstr "%1 (%2%) 剩余"
 
 #: contents/ui/BatteryItem.qml
 msgctxt "Battery is discharging"
 msgid "%1% remaining"
-msgstr ""
+msgstr "%1% 剩余"
 
 #: contents/ui/BatteryItem.qml
 msgctxt "Battery is currently not present in the bay"
 msgid "Not present"
-msgstr ""
+msgstr "无预设"
 
 #: contents/ui/BatteryItem.qml
 msgid "Battery is configured to charge up to approximately %1%."
@@ -189,21 +189,21 @@ msgctxt ""
 "@action:button Prevent an app from blocking automatic sleep and screen "
 "locking after inactivity"
 msgid "Unblock"
-msgstr ""
+msgstr "取消阻止"
 
 #: contents/ui/InhibitionItem.qml
 msgctxt ""
 "@action:button Undo preventing an app from blocking automatic sleep and "
 "screen locking after inactivity"
 msgid "Block Again"
-msgstr ""
+msgstr "再次阻止"
 
 #: contents/ui/InhibitionItem.qml
 msgctxt ""
 "@action:button Prevent an app from blocking automatic sleep and screen "
 "locking after inactivity"
 msgid "Only this time"
-msgstr ""
+msgstr "仅这一次"
 
 #: contents/ui/InhibitionItem.qml
 msgctxt ""
@@ -220,15 +220,15 @@ msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Power Save"
-msgstr ""
+msgstr "节能"
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Balanced"
-msgstr ""
+msgstr "平衡"
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Performance"
-msgstr ""
+msgstr "高性能"
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Power Profile"
@@ -236,15 +236,15 @@ msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Select a power plan:"
-msgstr ""
+msgstr "选择电源计划"
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Power profile set to: "
-msgstr ""
+msgstr "电源配置设置为："
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Failed to activate %1 mode"
-msgstr ""
+msgstr "无法激活 %1 模式"
 
 #: contents/ui/PowerProfileItem.qml
 msgid ""
@@ -259,7 +259,7 @@ msgstr ""
 
 #: contents/ui/PowerProfileItem.qml
 msgid "Performance mode is unavailable."
-msgstr ""
+msgstr "高性能模式现在不可用。"
 
 #: contents/ui/PowerProfileItem.qml
 msgid ""
@@ -309,7 +309,7 @@ msgstr ""
 
 #: contents/ui/main.qml
 msgid "More power options"
-msgstr ""
+msgstr "更多电源选项"
 
 #: contents/ui/main.qml
 msgid "Battery is not present in the bay"
@@ -317,7 +317,7 @@ msgstr ""
 
 #: contents/ui/main.qml
 msgid "Fully Charged"
-msgstr ""
+msgstr "电量充满"
 
 #: contents/ui/main.qml
 msgid "Battery at %1%, not Charging"
@@ -325,15 +325,15 @@ msgstr ""
 
 #: contents/ui/main.qml
 msgid "Battery at %1%, plugged in but still discharging"
-msgstr ""
+msgstr "%1% 电量，插入但仍在放电"
 
 #: contents/ui/main.qml
 msgid "Battery at %1%, Charging"
-msgstr ""
+msgstr "%1% 电量，正在充电"
 
 #: contents/ui/main.qml
 msgid "Battery at %1%"
-msgstr ""
+msgstr "%1% 电量"
 
 #: contents/ui/main.qml
 msgid "The power supply is not powerful enough to charge the battery"
@@ -341,30 +341,30 @@ msgstr ""
 
 #: contents/ui/main.qml
 msgid "No Batteries Available"
-msgstr ""
+msgstr "电池不可用"
 
 #: contents/ui/main.qml
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
-msgstr ""
+msgstr "%1 直到电池充满"
 
 #: contents/ui/main.qml
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
-msgstr ""
+msgstr "%1 剩余"
 
 #: contents/ui/main.qml
 msgid "Not charging"
-msgstr ""
+msgstr "未充电"
 
 #: contents/ui/main.qml
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
-msgstr ""
+msgstr "自动休眠和屏幕锁定已禁用；中键点击以重新启用"
 
 #: contents/ui/main.qml
 msgid "Middle-click to disable automatic sleep and screen locking"
-msgstr ""
+msgstr "中键点击以禁用自动休眠和屏幕锁定"
 
 #: contents/ui/main.qml
 msgid "An application has requested activating Performance mode"
@@ -374,7 +374,7 @@ msgstr[1] ""
 
 #: contents/ui/main.qml
 msgid "System is in Performance mode; scroll to change"
-msgstr ""
+msgstr "系统现在在高性能模式下运行；滚动以更改"
 
 #: contents/ui/main.qml
 msgid "An application has requested activating Power Save mode"
@@ -384,16 +384,16 @@ msgstr[1] ""
 
 #: contents/ui/main.qml
 msgid "System is in Power Save mode; scroll to change"
-msgstr ""
+msgstr "系统现在在节能模式下运行；滚动以更改"
 
 #: contents/ui/main.qml
 msgid "System is in Balanced Power mode; scroll to change"
-msgstr ""
+msgstr "系统现在在平衡模式下运行；滚动以更改"
 
 #: contents/ui/main.qml
 msgid "&Show Energy Information…"
-msgstr ""
+msgstr "显示电量信息(&E)..."
 
 #: contents/ui/main.qml
 msgid "&Configure Power Management…"
-msgstr ""
+msgstr "配置电量管理(&P)..."
