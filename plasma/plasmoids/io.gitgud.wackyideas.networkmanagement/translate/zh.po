@@ -19,115 +19,115 @@ msgstr ""
 
 #: metadata.json
 msgid "Network Management"
-msgstr ""
+msgstr "网络管理器 (Aero)"
 
 #: metadata.json
 msgid "Network status and control"
-msgstr ""
+msgstr "网络状态和控制但是外观像 Aero"
 
 #: contents/config/main.xml
 msgid "Last selected details tab (speed, details)"
-msgstr ""
+msgstr "最后选择的详情选项卡（速度、详情）"
 
 #: contents/ui/ConnectionItem.qml
 msgid "Connect"
-msgstr ""
+msgstr "连接"
 
 #: contents/ui/ConnectionItem.qml
 msgid "Disconnect"
-msgstr ""
+msgstr "断开"
 
 #: contents/ui/ConnectionItem.qml contents/ui/DetailsWindow.qml
 msgid "Speed"
-msgstr ""
+msgstr "速度"
 
 #: contents/ui/ConnectionItem.qml
 msgid "Show Network's QR Code"
-msgstr ""
+msgstr "显示网络二维码"
 
 #: contents/ui/ConnectionItem.qml
 msgid "Configure…"
-msgstr ""
+msgstr "配置..."
 
 #: contents/ui/ConnectionItem.qml
 msgid "Details"
-msgstr ""
+msgstr "详情"
 
 #: contents/ui/ConnectionItem.qml contents/ui/ConnectionListPage.qml
 msgid "Available"
-msgstr ""
+msgstr "可用"
 
 #: contents/ui/ConnectionListPage.qml
 msgid "Available connections"
-msgstr ""
+msgstr "可用连接"
 
 #: contents/ui/ConnectionListPage.qml
 msgid "Airplane mode is enabled"
-msgstr ""
+msgstr "飞行模式已启用"
 
 #: contents/ui/ConnectionListPage.qml
 msgid "Wireless and mobile networks are deactivated"
-msgstr ""
+msgstr "无线网络和移动网络已被禁用"
 
 #: contents/ui/ConnectionListPage.qml
 msgid "Wireless is deactivated"
-msgstr ""
+msgstr "无线网络已被禁用"
 
 #: contents/ui/ConnectionListPage.qml
 msgid "Mobile network is deactivated"
-msgstr ""
+msgstr "移动网络已被禁用"
 
 #: contents/ui/ConnectionListPage.qml
 msgid "No matches"
-msgstr ""
+msgstr "无匹配项目"
 
 #: contents/ui/ConnectionListPage.qml
 msgid "No available connections"
-msgstr ""
+msgstr "无可用连接"
 
 #: contents/ui/DetailsText.qml
 msgid "Copy"
-msgstr ""
+msgstr "复制"
 
 #: contents/ui/DetailsText.qml
 msgid "Connection"
-msgstr ""
+msgstr "连接"
 
 #: contents/ui/DetailsText.qml
 msgid "Activity"
-msgstr ""
+msgstr "活动"
 
 #: contents/ui/DetailsText.qml
 msgid "Sent"
-msgstr ""
+msgstr "发送"
 
 #: contents/ui/DetailsText.qml
 msgid "Received"
-msgstr ""
+msgstr "接收"
 
 #: contents/ui/DetailsText.qml
 msgid "Bytes:"
-msgstr ""
+msgstr "字节："
 
 #: contents/ui/DetailsWindow.qml
 msgid "General"
-msgstr ""
+msgstr "全局"
 
 #: contents/ui/DetailsWindow.qml
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 #: contents/ui/ListItem.qml
 msgid "Connected"
-msgstr ""
+msgstr "已连接"
 
 #: contents/ui/PopupDialog.qml
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: contents/ui/ShareNetworkQrCodePage.qml
 msgid "Scan this QR code with another device to connect to the \"%1\" network."
-msgstr ""
+msgstr "在其他设备上扫描此二维码以连接到“%1”网络。"
 
 #: contents/ui/Toolbar.qml
 msgid "Wi-Fi"
@@ -135,11 +135,11 @@ msgstr ""
 
 #: contents/ui/Toolbar.qml
 msgid "Mobile network"
-msgstr ""
+msgstr "移动网络"
 
 #: contents/ui/Toolbar.qml
 msgid "Airplane mode"
-msgstr ""
+msgstr "飞行模式"
 
 #: contents/ui/Toolbar.qml
 msgid "Configure network connections…"
@@ -154,7 +154,7 @@ msgstr ""
 
 #: contents/ui/TrafficMonitor.qml
 msgid "Graph"
-msgstr ""
+msgstr "图标"
 
 #: contents/ui/TrafficMonitor.qml
 msgid "/s"
@@ -162,58 +162,58 @@ msgstr ""
 
 #: contents/ui/TrafficMonitor.qml
 msgid "Upload"
-msgstr ""
+msgstr "上传"
 
 #: contents/ui/TrafficMonitor.qml
 msgid "Download"
-msgstr ""
+msgstr "下载"
 
 #: contents/ui/TrafficMonitor.qml
 msgid "Status"
-msgstr ""
+msgstr "状态"
 
 #: contents/ui/main.qml
 msgid "Open Network and Sharing Center"
-msgstr ""
+msgstr "打开网络和共享中心"
 
 #: contents/ui/main.qml
 msgid "Networks"
-msgstr ""
+msgstr "网络"
 
 #: contents/ui/main.qml
 msgctxt "@info:tooltip"
 msgid "Middle-click to turn off Airplane Mode"
-msgstr ""
+msgstr "中键点击以关闭飞行模式"
 
 #: contents/ui/main.qml
 msgctxt "@info:tooltip"
 msgid "Middle-click to turn on Airplane Mode"
-msgstr ""
+msgstr "中键点击以开启飞行模式"
 
 #: contents/ui/main.qml
 msgid "Enable Wi-Fi"
-msgstr ""
+msgstr "启用 Wi-Fi"
 
 #: contents/ui/main.qml
 msgid "Enable Mobile Network"
-msgstr ""
+msgstr "启用移动网络"
 
 #: contents/ui/main.qml
 msgid "Enable Airplane Mode"
-msgstr ""
+msgstr "启用飞行模式"
 
 #: contents/ui/main.qml
-msgid "Hotspot"
-msgstr ""
+msgid "Hozspot"
+msgstr "热点"
 
 #: contents/ui/main.qml
 msgid "Scan Wifi QR Code"
-msgstr ""
+msgstr "扫描 WiFi 二维码"
 
 #: contents/ui/main.qml
 msgid "Open Network Login Page…"
-msgstr ""
+msgstr "打开网络登录页面..."
 
 #: contents/ui/main.qml
 msgid "&Configure Network Connections…"
-msgstr ""
+msgstr "配置网络连接(&C)..."
